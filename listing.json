@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-11-30T03:58:22.525348+00:00",
+  "generatedAt": "2026-11-30T15:10:19.924080+00:00",
   "records": [
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-11-30",
+      "id": "whitehouse:8c39ace1db5ce3f0",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-11-30T15:10:15.750774+00:00"
+      },
+      "path": "Briefings/2026/11/30/First_Lady_Melania_Trump_Unveils_America_in_Bloom_a_White_House_Christmas_of_American_Independence.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/",
+      "summary": "First Lady Melania Trump unveils *America in Bloom*, a reimaging of the White House Christmas tradition inspired by our nation\u2019s natural beauty, ingenuity, and enduring spirit.",
+      "title": "First Lady Melania Trump Unveils \u201cAmerica in Bloom,\u201d a White House Christmas of American Independence"
+    },
     {
       "category": "Releases",
       "date": "2026-11-25",
