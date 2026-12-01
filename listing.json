@@ -1,6 +1,58 @@
 {
-  "generatedAt": "2026-11-30T15:10:19.924080+00:00",
+  "generatedAt": "2026-12-01T06:29:31.240556+00:00",
   "records": [
+    {
+      "category": "Releases",
+      "date": "2026-11-30",
+      "id": "whitehouse:855c2a72c5fa1891",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-01T06:29:25.674668+00:00"
+      },
+      "path": "Releases/2026/11/30/Packed_Airports_and_Record_Holiday_Sales_Cap_a_Week_of_Blockbuster_Economic_Data.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/",
+      "summary": "**Americans packed the airports and checkout lines this Thanksgiving \u2014 the strongest signal yet that the economy is roaring under President Donald J. Trump.** The busiest skies in 16 years and record holiday spending cap a run of blockbuster economic news, from the fastest growth",
+      "title": "Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data"
+    },
+    {
+      "category": "Nominations & Appointments",
+      "date": "2026-11-30",
+      "id": "whitehouse:c92489a53ce064ef",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-01T06:29:24.868047+00:00"
+      },
+      "path": "Actions/Nominations/2026/11/30/Nominations_Sent_to_the_Senate.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/",
+      "summary": "NOMINATIONS SENT TO THE SENATE:",
+      "title": "Nominations Sent to the Senate"
+    },
+    {
+      "category": "Nominations & Appointments",
+      "date": "2026-11-30",
+      "id": "whitehouse:20375512be10143c",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-01T06:29:25.267975+00:00"
+      },
+      "path": "Actions/Nominations/2026/11/30/Nominations_Sent_to_the_Senate_49e3f7ad.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
+      "summary": "NOMINATIONS SENT TO THE SENATE:",
+      "title": "Nominations Sent to the Senate"
+    },
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-11-30",
+      "id": "whitehouse:afbf9bed6cc6c4e8",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-01T06:29:26.069115+00:00"
+      },
+      "path": "Briefings/2026/11/30/First_Lady_Melania_Trump_Welcomes_Children_Adopted_from_Foster_Care_and_Military_Children_to_the_White_House.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/",
+      "summary": "First Lady Melania Trump welcomed children adopted from foster care and military children to the White House today.",
+      "title": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House"
+    },
     {
       "category": "Briefings & Statements",
       "date": "2026-11-30",

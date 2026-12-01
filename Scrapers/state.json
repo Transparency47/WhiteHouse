@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-11-30T15:10:17.522430+00:00",
+  "last_successful_run": "2026-12-01T06:29:27.279252+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -5610,6 +5610,17 @@
       ],
       "published": "2026-11-30T09:00:00-05:00",
       "title": "First Lady Melania Trump Unveils \u201cAmerica in Bloom,\u201d a White House Christmas of American Independence"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-01T06:29:26.069115+00:00",
+      "paths": [
+        "Briefings/2026/11/30/First_Lady_Melania_Trump_Welcomes_Children_Adopted_from_Foster_Care_and_Military_Children_to_the_White_House.md"
+      ],
+      "published": "2026-11-30T12:34:19-05:00",
+      "title": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trumps-fostering-the-future-together-grows-its-international-momentum-across-the-united-states-asia-europe-and-the-caribbean/": {
       "categories": [
@@ -17812,6 +17823,30 @@
       "published": "2026-11-16T15:50:09-05:00",
       "title": "Nominations Sent to the Senate"
     },
+    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/": {
+      "categories": [
+        "Presidential Actions",
+        "Nominations & Appointments"
+      ],
+      "last_accessed": "2026-12-01T06:29:25.267975+00:00",
+      "paths": [
+        "Actions/Nominations/2026/11/30/Nominations_Sent_to_the_Senate_49e3f7ad.md"
+      ],
+      "published": "2026-11-30T15:27:43-05:00",
+      "title": "Nominations Sent to the Senate"
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/": {
+      "categories": [
+        "Presidential Actions",
+        "Nominations & Appointments"
+      ],
+      "last_accessed": "2026-12-01T06:29:24.868047+00:00",
+      "paths": [
+        "Actions/Nominations/2026/11/30/Nominations_Sent_to_the_Senate.md"
+      ],
+      "published": "2026-11-30T20:53:28-05:00",
+      "title": "Nominations Sent to the Senate"
+    },
     "https://www.whitehouse.gov/presidential-actions/2026/11/presidential-determination-concerning-wildfire-suppression-activities-in-the-united-states/": {
       "categories": [
         "Presidential Actions",
@@ -25505,6 +25540,17 @@
       ],
       "published": "2026-11-18T10:43:23-05:00",
       "title": "\u201cNo Indication of a Cyberattack\u201d: DNI Clayton and Secretary Rubio on Recent Tech Outages"
+    },
+    "https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-01T06:29:25.674668+00:00",
+      "paths": [
+        "Releases/2026/11/30/Packed_Airports_and_Record_Holiday_Sales_Cap_a_Week_of_Blockbuster_Economic_Data.md"
+      ],
+      "published": "2026-11-30T13:33:40-05:00",
+      "title": "Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data"
     },
     "https://www.whitehouse.gov/releases/2026/11/president-trump-brings-home-billions-in-economic-growth-and-strengthens-americas-security/": {
       "categories": [
