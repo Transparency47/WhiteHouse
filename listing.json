@@ -1,6 +1,32 @@
 {
-  "generatedAt": "2026-12-01T06:29:31.240556+00:00",
+  "generatedAt": "2026-12-02T04:02:06.250966+00:00",
   "records": [
+    {
+      "category": "Releases",
+      "date": "2026-12-01",
+      "id": "whitehouse:3b172eb792b6bcc0",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-02T04:02:01.262148+00:00"
+      },
+      "path": "Releases/2026/12/01/Trump_Accounts_Top_9_Billion_as_Millions_of_American_Children_Gain_a_Financial_Head_Start.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+      "summary": "**President Donald J. Trump\u2019s signature Trump Accounts have become one of the fastest-growing wealth-building programs in American history.** Since the July 4, 2026, launch, total assets deposited have [soared](https://trumpaccounts.gov/news/friends-and-family-contributions-cross",
+      "title": "Trump Accounts Top $9 Billion as Millions of American Children Gain a Financial Head Start"
+    },
+    {
+      "category": "Releases",
+      "date": "2026-12-01",
+      "id": "whitehouse:01339a92ad72add3",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-02T04:02:00.865018+00:00"
+      },
+      "path": "Releases/2026/12/01/President_Trumps_Historic_Permitting_Reform_Legislation_Will_Lower_Costs_Unleash_American_Energy_and_Get_America_Building_Again.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/",
+      "summary": "President Donald J. Trump is advancing his America First Energy Agenda by fixing America\u2019s broken permitting system. The [Bipartisan American Affordability and Jobs Act of 2026](https://www.whitehouse.gov/wp-content/uploads/2026/11/SAP-S5653.pdf) (BAAJA) is a historic opportunity",
+      "title": "President Trump\u2019s Historic Permitting Reform Legislation Will Lower Costs, Unleash American Energy, and Get America Building Again"
+    },
     {
       "category": "Releases",
       "date": "2026-11-30",

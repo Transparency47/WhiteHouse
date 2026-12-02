@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-01T06:29:27.279252+00:00",
+  "last_successful_run": "2026-12-02T04:02:03.016891+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -25749,6 +25749,28 @@
       ],
       "published": "2026-11-20T17:57:43-05:00",
       "title": "WHAT THEY ARE SAYING: Send the Bipartisan American Affordability and Jobs Act to President Trump\u2019s Desk"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-02T04:02:00.865018+00:00",
+      "paths": [
+        "Releases/2026/12/01/President_Trumps_Historic_Permitting_Reform_Legislation_Will_Lower_Costs_Unleash_American_Energy_and_Get_America_Building_Again.md"
+      ],
+      "published": "2026-12-01T12:09:04-05:00",
+      "title": "President Trump\u2019s Historic Permitting Reform Legislation Will Lower Costs, Unleash American Energy, and Get America Building Again"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-02T04:02:01.262148+00:00",
+      "paths": [
+        "Releases/2026/12/01/Trump_Accounts_Top_9_Billion_as_Millions_of_American_Children_Gain_a_Financial_Head_Start.md"
+      ],
+      "published": "2026-12-01T11:30:15-05:00",
+      "title": "Trump Accounts Top $9 Billion as Millions of American Children Gain a Financial Head Start"
     },
     "https://www.whitehouse.gov/remarks/2025/01/the-inaugural-address/": {
       "categories": [
