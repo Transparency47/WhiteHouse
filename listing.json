@@ -1,6 +1,84 @@
 {
-  "generatedAt": "2026-12-02T04:02:06.250966+00:00",
+  "generatedAt": "2026-12-03T04:38:38.671419+00:00",
   "records": [
+    {
+      "category": "Releases",
+      "date": "2026-12-02",
+      "id": "whitehouse:b9a3149c9ef79a12",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-03T04:38:31.763720+00:00"
+      },
+      "path": "Releases/2026/12/02/TDS_in_Action_Democrat_Governors_Block_Student_Scholarships_and_Foster_Kids_Savings.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/",
+      "summary": "**Democrat governors are denying America\u2019s kids new educational resources and a financial head start solely to appease their political bosses and indulge their Trump Derangement Syndrome.** Two historic Trump Administration programs put new resources and choices directly in the h",
+      "title": "TDS in Action: Democrat Governors Block Student Scholarships and Foster Kids\u2019 Savings"
+    },
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-02",
+      "id": "whitehouse:7ef163c8f744ddbc",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-03T04:38:32.151111+00:00"
+      },
+      "path": "Briefings/2026/12/02/Presidential_Message_on_the_203rd_Anniversary_of_the_Monroe_Doctrine.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/",
+      "summary": "In 1823, with America rising to become a superpower and the leader of the Western Hemisphere, President James Monroe proudly proclaimed what the world now knows to be an indisputable fact: The United States of America will never waver in defending its freedoms, citizens, and nati",
+      "title": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine"
+    },
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-02",
+      "id": "whitehouse:7a3fdeccfe421780",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-03T04:38:33.330369+00:00"
+      },
+      "path": "Briefings/2026/12/02/First_Lady_Melania_Trump_Todays_Acts_of_Generosity_Can_Inspire_Tomorrows_Innovators.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators/",
+      "summary": "First Lady Melania Trump emphasized the transformative power of generosity this Christmas, noting that a single act of kindness toward a child facing adversity can inspire a lifetime of imagination and innovation.",
+      "title": "First Lady Melania Trump: Today\u2019s Acts of Generosity Can Inspire Tomorrow\u2019s Innovators"
+    },
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-02",
+      "id": "whitehouse:35b93296633f0a3e",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-03T04:38:32.926723+00:00"
+      },
+      "path": "Briefings/2026/12/02/First_Lady_Melania_Trump_Honors_the_Spirit_of_Blair_House_and_the_Enduring_Pursuit_of_World_Peace.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/",
+      "summary": "First Lady Melania Trump delivered remarks this evening at a Friends of Blair House reception honoring a remarkable American residence whose walls have witnessed generations of consequential conversations between world leaders.",
+      "title": "First Lady Melania Trump Honors the Spirit of Blair House and the Enduring Pursuit of World Peace"
+    },
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-02",
+      "id": "whitehouse:c6c57de3ac1614fd",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-03T04:38:32.538588+00:00"
+      },
+      "path": "Briefings/2026/12/02/Congressional_Bills_H_R_2302_H_R_2400_H_R_5254_H_R_7834_and_H_R_8454_Signed_into_Law.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/",
+      "summary": "On Wednesday, December 2, 2026, the President signed into law:",
+      "title": "Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law"
+    },
+    {
+      "category": "Releases",
+      "date": "2026-12-01",
+      "id": "whitehouse:9265727867c36831",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-03T04:38:33.778031+00:00"
+      },
+      "path": "Releases/2026/12/01/Most_Significant_Bipartisan_Victory_in_Decades_Congress_Sends_Landmark_Permitting_Reform_to_President_Trumps_Desk.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/",
+      "summary": "**Tonight, Congress delivered a historic bipartisan victory for American workers and families, passing the Bipartisan American Affordability and Jobs Act of 2026 and sending the landmark** [**permitting reform bill**](https://www.whitehouse.gov/releases/2026/12/president-trumps-h",
+      "title": "\u201cMost Significant Bipartisan Victory in Decades\u201d: Congress Sends Landmark Permitting Reform to President Trump\u2019s Desk"
+    },
     {
       "category": "Releases",
       "date": "2026-12-01",

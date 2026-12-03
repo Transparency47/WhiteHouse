@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-02T04:02:03.016891+00:00",
+  "last_successful_run": "2026-12-03T04:38:35.372138+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -5830,6 +5830,50 @@
       ],
       "published": "2026-11-19T08:53:04-05:00",
       "title": "U.S.-Russia-China Heads of State Declaration toward Peace"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-03T04:38:32.538588+00:00",
+      "paths": [
+        "Briefings/2026/12/02/Congressional_Bills_H_R_2302_H_R_2400_H_R_5254_H_R_7834_and_H_R_8454_Signed_into_Law.md"
+      ],
+      "published": "2026-12-02T19:10:30-05:00",
+      "title": "Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-03T04:38:32.926723+00:00",
+      "paths": [
+        "Briefings/2026/12/02/First_Lady_Melania_Trump_Honors_the_Spirit_of_Blair_House_and_the_Enduring_Pursuit_of_World_Peace.md"
+      ],
+      "published": "2026-12-02T19:08:18-05:00",
+      "title": "First Lady Melania Trump Honors the Spirit of Blair House and the Enduring Pursuit of World Peace"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-03T04:38:33.330369+00:00",
+      "paths": [
+        "Briefings/2026/12/02/First_Lady_Melania_Trump_Todays_Acts_of_Generosity_Can_Inspire_Tomorrows_Innovators.md"
+      ],
+      "published": "2026-12-02T12:15:43-05:00",
+      "title": "First Lady Melania Trump: Today\u2019s Acts of Generosity Can Inspire Tomorrow\u2019s Innovators"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-03T04:38:32.151111+00:00",
+      "paths": [
+        "Briefings/2026/12/02/Presidential_Message_on_the_203rd_Anniversary_of_the_Monroe_Doctrine.md"
+      ],
+      "published": "2026-12-02T19:13:52-05:00",
+      "title": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine"
     },
     "https://www.whitehouse.gov/fact-sheets/2025/01/fact-sheet-executive-order-to-establish-united-states-leadership-in-digital-financial-technology/": {
       "categories": [
@@ -25750,6 +25794,17 @@
       "published": "2026-11-20T17:57:43-05:00",
       "title": "WHAT THEY ARE SAYING: Send the Bipartisan American Affordability and Jobs Act to President Trump\u2019s Desk"
     },
+    "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-03T04:38:33.778031+00:00",
+      "paths": [
+        "Releases/2026/12/01/Most_Significant_Bipartisan_Victory_in_Decades_Congress_Sends_Landmark_Permitting_Reform_to_President_Trumps_Desk.md"
+      ],
+      "published": "2026-12-01T23:28:28-05:00",
+      "title": "\u201cMost Significant Bipartisan Victory in Decades\u201d: Congress Sends Landmark Permitting Reform to President Trump\u2019s Desk"
+    },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/": {
       "categories": [
         "Releases"
@@ -25760,6 +25815,17 @@
       ],
       "published": "2026-12-01T12:09:04-05:00",
       "title": "President Trump\u2019s Historic Permitting Reform Legislation Will Lower Costs, Unleash American Energy, and Get America Building Again"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-03T04:38:31.763720+00:00",
+      "paths": [
+        "Releases/2026/12/02/TDS_in_Action_Democrat_Governors_Block_Student_Scholarships_and_Foster_Kids_Savings.md"
+      ],
+      "published": "2026-12-02T19:49:26-05:00",
+      "title": "TDS in Action: Democrat Governors Block Student Scholarships and Foster Kids\u2019 Savings"
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/": {
       "categories": [
