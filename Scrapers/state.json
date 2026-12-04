@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-04T14:25:11.549522+00:00",
+  "last_successful_run": "2026-12-04T22:20:46.930113+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -5874,6 +5874,17 @@
       ],
       "published": "2026-12-02T12:15:43-05:00",
       "title": "First Lady Melania Trump: Today\u2019s Acts of Generosity Can Inspire Tomorrow\u2019s Innovators"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-04T22:20:45.380492+00:00",
+      "paths": [
+        "Briefings/2026/12/04/Presidential_Message_on_Hanukkah.md"
+      ],
+      "published": "2026-12-04T15:00:00-05:00",
+      "title": "Presidential Message on Hanukkah"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/": {
       "categories": [
@@ -25893,6 +25904,17 @@
       ],
       "published": "2026-12-01T11:30:15-05:00",
       "title": "Trump Accounts Top $9 Billion as Millions of American Children Gain a Financial Head Start"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-04T22:20:45.767306+00:00",
+      "paths": [
+        "Releases/2026/12/04/Trump_Administration_Purges_Tens_of_Thousands_of_Unqualified_Illegal_Alien_Truck_Drivers_from_Americas_Highways.md"
+      ],
+      "published": "2026-12-04T14:49:38-05:00",
+      "title": "Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America\u2019s Highways"
     },
     "https://www.whitehouse.gov/remarks/2025/01/the-inaugural-address/": {
       "categories": [

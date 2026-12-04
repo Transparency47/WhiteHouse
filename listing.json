@@ -1,6 +1,32 @@
 {
-  "generatedAt": "2026-12-04T14:25:14.454362+00:00",
+  "generatedAt": "2026-12-04T22:20:50.154955+00:00",
   "records": [
+    {
+      "category": "Releases",
+      "date": "2026-12-04",
+      "id": "whitehouse:03753721b0825e2b",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-04T22:20:45.767306+00:00"
+      },
+      "path": "Releases/2026/12/04/Trump_Administration_Purges_Tens_of_Thousands_of_Unqualified_Illegal_Alien_Truck_Drivers_from_Americas_Highways.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways/",
+      "summary": "**Democrats threw open the border to millions of illegal aliens, then Democrat-run states handed commercial driver\u2019s licenses to drivers who had no right to them \u2014 many of whom couldn\u2019t even read a road sign.** Under President Donald J. Trump, illegal alien truckers are finally b",
+      "title": "Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America\u2019s Highways"
+    },
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-04",
+      "id": "whitehouse:1f20b43d849294bf",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-04T22:20:45.380492+00:00"
+      },
+      "path": "Briefings/2026/12/04/Presidential_Message_on_Hanukkah.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
+      "summary": "The First Lady and I send our best wishes to the Jewish communities in the United States and around the world celebrating Hanukkah.",
+      "title": "Presidential Message on Hanukkah"
+    },
     {
       "category": "Briefings & Statements",
       "date": "2026-12-03",
