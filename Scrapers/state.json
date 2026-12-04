@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-03T04:38:35.372138+00:00",
+  "last_successful_run": "2026-12-04T05:45:05.843764+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -5831,6 +5831,17 @@
       "published": "2026-11-19T08:53:04-05:00",
       "title": "U.S.-Russia-China Heads of State Declaration toward Peace"
     },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-04T05:45:04.579877+00:00",
+      "paths": [
+        "Briefings/2026/12/03/Congressional_Bill_H_R_2347_Signed_into_Law.md"
+      ],
+      "published": "2026-12-03T15:09:01-05:00",
+      "title": "Congressional Bill H.R. 2347 Signed into Law"
+    },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/": {
       "categories": [
         "Briefings & Statements"
@@ -5863,6 +5874,17 @@
       ],
       "published": "2026-12-02T12:15:43-05:00",
       "title": "First Lady Melania Trump: Today\u2019s Acts of Generosity Can Inspire Tomorrow\u2019s Innovators"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-04T05:45:03.269286+00:00",
+      "paths": [
+        "Briefings/2026/12/03/Presidential_Message_on_National_Impaired_Driving_Prevention_Month.md"
+      ],
+      "published": "2026-12-03T17:45:13-05:00",
+      "title": "Presidential Message on National Impaired Driving Prevention Month"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/": {
       "categories": [
@@ -10054,6 +10076,17 @@
       ],
       "published": "2026-11-20T10:39:53-05:00",
       "title": "President Trump Brings Home Billions in Economic Growth and Strengthens America\u2019s Security"
+    },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/": {
+      "categories": [
+        "Fact Sheets"
+      ],
+      "last_accessed": "2026-12-04T05:45:04.152442+00:00",
+      "paths": [
+        "Fact Sheets/2026/12/03/Fact_Sheet_President_Trump_Signs_Bipartisan_American_Affordability_and_Jobs_Act_into_Law.md"
+      ],
+      "published": "2026-12-03T15:17:30-05:00",
+      "title": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law"
     },
     "https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism/": {
       "categories": [
@@ -17951,6 +17984,18 @@
       "published": "2026-11-10T16:12:15-05:00",
       "title": "VETERANS DAY, 2026"
     },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/": {
+      "categories": [
+        "Presidential Actions",
+        "Nominations & Appointments"
+      ],
+      "last_accessed": "2026-12-04T05:45:03.702659+00:00",
+      "paths": [
+        "Actions/Nominations/2026/12/03/Nominations_Sent_to_the_Senate.md"
+      ],
+      "published": "2026-12-03T15:24:00-05:00",
+      "title": "Nominations Sent to the Senate"
+    },
     "https://www.whitehouse.gov/releases/2025/02/america-is-back-and-president-trump-is-just-getting-started/": {
       "categories": [
         "Releases"
@@ -25804,6 +25849,17 @@
       ],
       "published": "2026-12-01T23:28:28-05:00",
       "title": "\u201cMost Significant Bipartisan Victory in Decades\u201d: Congress Sends Landmark Permitting Reform to President Trump\u2019s Desk"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-04T05:45:02.836370+00:00",
+      "paths": [
+        "Releases/2026/12/03/President_Trump_Signs_Landmark_Permitting_Reform_to_Cut_Energy_Bills_and_Get_America_Building_Again.md"
+      ],
+      "published": "2026-12-03T20:39:15-05:00",
+      "title": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again"
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/": {
       "categories": [

@@ -1,6 +1,71 @@
 {
-  "generatedAt": "2026-12-03T04:38:38.671419+00:00",
+  "generatedAt": "2026-12-04T05:45:09.910543+00:00",
   "records": [
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-03",
+      "id": "whitehouse:da20a7245c3ab612",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-04T05:45:03.269286+00:00"
+      },
+      "path": "Briefings/2026/12/03/Presidential_Message_on_National_Impaired_Driving_Prevention_Month.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
+      "summary": "The freedom to travel our Nation\u2019s roadways is one of the great privileges of American life, and it carries the solemn responsibility of every driver to protect their fellow citizens traveling alongside them. During National Impaired Driving Prevention Month, we renew our commitm",
+      "title": "Presidential Message on National Impaired Driving Prevention Month"
+    },
+    {
+      "category": "Releases",
+      "date": "2026-12-03",
+      "id": "whitehouse:940d1abe9527ee9a",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-04T05:45:02.836370+00:00"
+      },
+      "path": "Releases/2026/12/03/President_Trump_Signs_Landmark_Permitting_Reform_to_Cut_Energy_Bills_and_Get_America_Building_Again.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/",
+      "summary": "**Today, President Donald J. Trump officially signed the Bipartisan American Affordability and Jobs Act of 2026 into law, delivering the most consequential** [**permitting reform**](https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislatio",
+      "title": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again"
+    },
+    {
+      "category": "Nominations & Appointments",
+      "date": "2026-12-03",
+      "id": "whitehouse:75105c7224ccdf64",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-04T05:45:03.702659+00:00"
+      },
+      "path": "Actions/Nominations/2026/12/03/Nominations_Sent_to_the_Senate.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/",
+      "summary": "NOMINATIONS SENT TO THE SENATE:",
+      "title": "Nominations Sent to the Senate"
+    },
+    {
+      "category": "Fact Sheets",
+      "date": "2026-12-03",
+      "id": "whitehouse:083ed0150578af5a",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-04T05:45:04.152442+00:00"
+      },
+      "path": "Fact Sheets/2026/12/03/Fact_Sheet_President_Trump_Signs_Bipartisan_American_Affordability_and_Jobs_Act_into_Law.md",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
+      "summary": "**FASTER PERMITS, LOWER COSTS AND MORE AMERICAN JOBS:** Today, President Donald J. Trump signed into law the historic Bipartisan American Affordability and Jobs Act (BAAJA), a generational law that will restore our country\u2019s legacy as a Nation of Builders. After decades of failed",
+      "title": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law"
+    },
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-03",
+      "id": "whitehouse:29d5a5edc06f1767",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-04T05:45:04.579877+00:00"
+      },
+      "path": "Briefings/2026/12/03/Congressional_Bill_H_R_2347_Signed_into_Law.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+      "summary": "On Thursday, December 3, 2026, the President signed into law:",
+      "title": "Congressional Bill H.R. 2347 Signed into Law"
+    },
     {
       "category": "Releases",
       "date": "2026-12-02",
