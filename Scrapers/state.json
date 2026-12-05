@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-04T22:20:46.930113+00:00",
+  "last_successful_run": "2026-12-05T04:05:54.167436+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -10088,6 +10088,17 @@
       "published": "2026-11-20T10:39:53-05:00",
       "title": "President Trump Brings Home Billions in Economic Growth and Strengthens America\u2019s Security"
     },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture/": {
+      "categories": [
+        "Fact Sheets"
+      ],
+      "last_accessed": "2026-12-05T04:05:52.482500+00:00",
+      "paths": [
+        "Fact Sheets/2026/12/04/Fact_Sheet_President_Donald_J_Trump_Preserves_American_Icon_John_Waynes_Legacy_Against_Radicals_Who_Seek_to_Tear_Down_American_Culture.md"
+      ],
+      "published": "2026-12-04T20:24:08-05:00",
+      "title": "Fact Sheet: President Donald J. Trump Preserves American Icon John Wayne\u2019s Legacy Against Radicals Who Seek to Tear Down American Culture"
+    },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/": {
       "categories": [
         "Fact Sheets"
@@ -17995,6 +18006,18 @@
       "published": "2026-11-10T16:12:15-05:00",
       "title": "VETERANS DAY, 2026"
     },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/": {
+      "categories": [
+        "Presidential Actions",
+        "Proclamations"
+      ],
+      "last_accessed": "2026-12-05T04:05:51.693928+00:00",
+      "paths": [
+        "Actions/Proclamations/2026/12/04/NATIONAL_PEARL_HARBOR_REMEMBRANCE_DAY_2026.md"
+      ],
+      "published": "2026-12-04T21:12:58-05:00",
+      "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026"
+    },
     "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/": {
       "categories": [
         "Presidential Actions",
@@ -18006,6 +18029,18 @@
       ],
       "published": "2026-12-03T15:24:00-05:00",
       "title": "Nominations Sent to the Senate"
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/": {
+      "categories": [
+        "Presidential Actions",
+        "Executive Orders"
+      ],
+      "last_accessed": "2026-12-05T04:05:52.092257+00:00",
+      "paths": [
+        "Actions/Executive Orders/2026/12/04/RENAMING_GEOGRAPHIC_FEATURES_IN_THE_STATE_OF_CALIFORNIA_TO_PRESERVE_THE_LEGACY_OF_AMERICAN_ICON_JOHN_WAYNE.md"
+      ],
+      "published": "2026-12-04T20:40:31-05:00",
+      "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE"
     },
     "https://www.whitehouse.gov/releases/2025/02/america-is-back-and-president-trump-is-just-getting-started/": {
       "categories": [

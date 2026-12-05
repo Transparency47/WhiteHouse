@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:20:50.154955+00:00",
+  "generatedAt": "2026-12-05T04:05:56.570955+00:00",
   "records": [
     {
       "category": "Releases",
@@ -15,6 +15,19 @@
       "title": "Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America\u2019s Highways"
     },
     {
+      "category": "Executive Orders",
+      "date": "2026-12-04",
+      "id": "whitehouse:6d569f79f3e1e5de",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-05T04:05:52.092257+00:00"
+      },
+      "path": "Actions/Executive Orders/2026/12/04/RENAMING_GEOGRAPHIC_FEATURES_IN_THE_STATE_OF_CALIFORNIA_TO_PRESERVE_THE_LEGACY_OF_AMERICAN_ICON_JOHN_WAYNE.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
+      "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including 16 U.S.C. 473, it is hereby ordered:",
+      "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE"
+    },
+    {
       "category": "Briefings & Statements",
       "date": "2026-12-04",
       "id": "whitehouse:1f20b43d849294bf",
@@ -26,6 +39,32 @@
       "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
       "summary": "The First Lady and I send our best wishes to the Jewish communities in the United States and around the world celebrating Hanukkah.",
       "title": "Presidential Message on Hanukkah"
+    },
+    {
+      "category": "Proclamations",
+      "date": "2026-12-04",
+      "id": "whitehouse:32ea48029681b65e",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-05T04:05:51.693928+00:00"
+      },
+      "path": "Actions/Proclamations/2026/12/04/NATIONAL_PEARL_HARBOR_REMEMBRANCE_DAY_2026.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
+      "summary": "Eighty-five years ago, a peaceful Sunday morning on the Hawaiian island of Oahu was shattered when Imperial Japanese air and naval forces launched an unprovoked surprise attack on the United States Pacific Fleet at Pearl Harbor. That fateful day tragically claimed the lives of mo",
+      "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026"
+    },
+    {
+      "category": "Fact Sheets",
+      "date": "2026-12-04",
+      "id": "whitehouse:78e200745347a6ad",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-05T04:05:52.482500+00:00"
+      },
+      "path": "Fact Sheets/2026/12/04/Fact_Sheet_President_Donald_J_Trump_Preserves_American_Icon_John_Waynes_Legacy_Against_Radicals_Who_Seek_to_Tear_Down_American_Culture.md",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture/",
+      "summary": "**RENAMING SIGNIFICANT GEOGRAPHIC FEATURES AFTER AMERICAN ICON JOHN WAYNE:** Today, President Donald J. Trump signed an Executive Order to rename a National Forest and mountaintop after the great American Actor John Wayne.",
+      "title": "Fact Sheet: President Donald J. Trump Preserves American Icon John Wayne\u2019s Legacy Against Radicals Who Seek to Tear Down American Culture"
     },
     {
       "category": "Briefings & Statements",
