@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-05T22:10:18.257786+00:00",
+  "last_successful_run": "2026-12-06T03:42:32.467455+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -25895,6 +25895,17 @@
       ],
       "published": "2026-12-01T23:28:28-05:00",
       "title": "\u201cMost Significant Bipartisan Victory in Decades\u201d: Congress Sends Landmark Permitting Reform to President Trump\u2019s Desk"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-06T03:42:31.314448+00:00",
+      "paths": [
+        "Releases/2026/12/05/President_Trump_Delivers_Historic_Investment_in_American_Technological_Dominance.md"
+      ],
+      "published": "2026-12-05T20:55:30-05:00",
+      "title": "President Trump Delivers Historic Investment in American Technological Dominance"
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
       "categories": [
