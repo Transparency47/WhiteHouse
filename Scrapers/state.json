@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-06T21:07:11.165594+00:00",
+  "last_successful_run": "2026-12-07T03:01:18.220691+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -25884,6 +25884,17 @@
       ],
       "published": "2026-11-20T17:57:43-05:00",
       "title": "WHAT THEY ARE SAYING: Send the Bipartisan American Affordability and Jobs Act to President Trump\u2019s Desk"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-07T03:01:17.020799+00:00",
+      "paths": [
+        "Releases/2026/12/06/Ambassador_Waltz_Attorney_General_Blanche_Take_President_Trumps_Winning_Record_to_the_Sunday_Shows.md"
+      ],
+      "published": "2026-12-06T18:41:50-05:00",
+      "title": "Ambassador Waltz, Attorney General Blanche Take President Trump\u2019s Winning Record to the Sunday Shows"
     },
     "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/": {
       "categories": [

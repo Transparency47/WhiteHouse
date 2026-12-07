@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-06T21:07:15.190554+00:00",
+  "generatedAt": "2026-12-07T03:01:22.302117+00:00",
   "records": [
+    {
+      "category": "Releases",
+      "date": "2026-12-06",
+      "id": "whitehouse:af1f9c90f03e4140",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-07T03:01:17.020799+00:00"
+      },
+      "path": "Releases/2026/12/06/Ambassador_Waltz_Attorney_General_Blanche_Take_President_Trumps_Winning_Record_to_the_Sunday_Shows.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
+      "summary": "**This morning, UN Ambassador Mike Waltz and Attorney General Todd Blanche took President Trump\u2019s historic record straight to the American people on the Sunday shows.** Ambassador Waltz spoke about his recent appointment as Press Secretary and laid out how this Administration is ",
+      "title": "Ambassador Waltz, Attorney General Blanche Take President Trump\u2019s Winning Record to the Sunday Shows"
+    },
     {
       "category": "Releases",
       "date": "2026-12-05",
