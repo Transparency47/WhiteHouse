@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-07T14:45:22.864368+00:00",
+  "last_successful_run": "2026-12-08T04:00:13.005034+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -25917,6 +25917,17 @@
       ],
       "published": "2026-12-05T20:55:30-05:00",
       "title": "President Trump Delivers Historic Investment in American Technological Dominance"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-08T04:00:11.839190+00:00",
+      "paths": [
+        "Releases/2026/12/07/President_Trump_Names_Decorated_Green_Beret_and_UN_Ambassador_Mike_Waltz_as_White_House_Press_Secretary.md"
+      ],
+      "published": "2026-12-07T16:49:31-05:00",
+      "title": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary"
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
       "categories": [

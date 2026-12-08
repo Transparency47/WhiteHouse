@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-07T14:45:26.921983+00:00",
+  "generatedAt": "2026-12-08T04:00:15.152297+00:00",
   "records": [
+    {
+      "category": "Releases",
+      "date": "2026-12-07",
+      "id": "whitehouse:625c40335463cc1f",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-08T04:00:11.839190+00:00"
+      },
+      "path": "Releases/2026/12/07/President_Trump_Names_Decorated_Green_Beret_and_UN_Ambassador_Mike_Waltz_as_White_House_Press_Secretary.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/",
+      "summary": "**President Donald J. Trump** [**announced**](https://truthsocial.com/@realDonaldTrump/posts/117731767306603958) **that Ambassador Mike Waltz \u2014 a combat-decorated Army Special Forces officer, former Congressman, and U.S. Ambassador to the United Nations \u2014 will become the 38th Whi",
+      "title": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary"
+    },
     {
       "category": "Releases",
       "date": "2026-12-06",
