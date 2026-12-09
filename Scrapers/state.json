@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-08T16:15:37.922283+00:00",
+  "last_successful_run": "2026-12-09T02:16:52.011886+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -5852,6 +5852,28 @@
       ],
       "published": "2026-12-02T19:10:30-05:00",
       "title": "Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-09T02:16:50.020081+00:00",
+      "paths": [
+        "Briefings/2026/12/08/First_Lady_Melania_Trump_Brings_Hope_and_Comfort_to_Children_and_their_Families_at_Childrens_National_Hospital.md"
+      ],
+      "published": "2026-12-08T16:31:59-05:00",
+      "title": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children\u2019s National Hospital"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-09T02:16:50.407596+00:00",
+      "paths": [
+        "Briefings/2026/12/08/First_Lady_Melania_Trump_Continues_Holiday_Tradition_with_Visit_to_Childrens_National_Hospital.md"
+      ],
+      "published": "2026-12-08T14:27:48-05:00",
+      "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children\u2019s National Hospital"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/": {
       "categories": [
@@ -25885,6 +25907,17 @@
       "published": "2026-11-20T17:57:43-05:00",
       "title": "WHAT THEY ARE SAYING: Send the Bipartisan American Affordability and Jobs Act to President Trump\u2019s Desk"
     },
+    "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-09T02:16:50.798255+00:00",
+      "paths": [
+        "Releases/2026/12/08/A_Police_Chief_Is_Dead_Minnesota_Democrats_Built_the_Sanctuary_Where_His_Accused_Killer_Roamed_Free.md"
+      ],
+      "published": "2026-12-08T12:37:53-05:00",
+      "title": "A Police Chief Is Dead. Minnesota Democrats Built the \u201cSanctuary\u201d Where His Accused Killer Roamed Free."
+    },
     "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/": {
       "categories": [
         "Releases"
@@ -25895,6 +25928,17 @@
       ],
       "published": "2026-12-06T18:41:50-05:00",
       "title": "Ambassador Waltz, Attorney General Blanche Take President Trump\u2019s Winning Record to the Sunday Shows"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-09T02:16:49.633156+00:00",
+      "paths": [
+        "Releases/2026/12/08/ICYMI_VPs_Task_Force_Exposes_Another_Massive_Fraud_Scheme_Run_by_Illegal_Aliens.md"
+      ],
+      "published": "2026-12-08T17:40:12-05:00",
+      "title": "ICYMI: VP\u2019s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens"
     },
     "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/": {
       "categories": [
