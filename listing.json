@@ -1,6 +1,84 @@
 {
-  "generatedAt": "2026-12-10T06:11:31.297067+00:00",
+  "generatedAt": "2026-12-10T23:46:14.288423+00:00",
   "records": [
+    {
+      "category": "Proclamations",
+      "date": "2026-12-10",
+      "id": "whitehouse:92ece45872479ece",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-10T23:46:06.968409+00:00"
+      },
+      "path": "Actions/Proclamations/2026/12/10/Protecting_Americans_from_Foreign_Extremism.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/",
+      "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered:",
+      "title": "Protecting Americans from Foreign Extremism"
+    },
+    {
+      "category": "Releases",
+      "date": "2026-12-10",
+      "id": "whitehouse:f15aa40aa71b0780",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-10T23:46:07.385420+00:00"
+      },
+      "path": "Releases/2026/12/10/Gas_Prices_Plunge_as_President_Trumps_Energy_Dominance_Agenda_Delivers_Real_Relief.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/",
+      "summary": "**President Donald J. Trump\u2019s America First economic agenda is delivering: lower prices, stronger growth, and real wage gains for Americans.** New data shows consumer prices fell in November as energy costs tumbled \u2014 just as President Trump promised.",
+      "title": "Gas Prices Plunge as President Trump\u2019s Energy Dominance Agenda Delivers Real Relief"
+    },
+    {
+      "category": "Fact Sheets",
+      "date": "2026-12-10",
+      "id": "whitehouse:558829850cae5ab0",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-10T23:46:06.548655+00:00"
+      },
+      "path": "Fact Sheets/2026/12/10/Fact_Sheet_President_Donald_J_Trump_Protects_Americans_from_Foreign_Extremism_Entering_Our_Country.md",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/",
+      "summary": "**PROTECTING AMERICANS FROM FOREIGN EXTREMISM, VIOLENCE, AND FRAUD:** Today, President Donald J. Trump signed an Executive Order to require the State Department and United States Citizenship and Immigration Services to take additional measures to prevent the entry of aliens into ",
+      "title": "Fact Sheet: President Donald J. Trump Protects Americans from Foreign Extremism Entering Our Country"
+    },
+    {
+      "category": "Fact Sheets",
+      "date": "2026-12-10",
+      "id": "whitehouse:eaaaf7a8fd33986d",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-10T23:46:08.641599+00:00"
+      },
+      "path": "Fact Sheets/2026/12/10/Fact_Sheet_President_Donald_J_Trump_Establishes_The_National_Compact_to_Defeat_Violent_Crime.md",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/",
+      "summary": "**COMBATING VIOLENT CRIME:** Today, President Donald J. Trump signed an Executive Order to establish a compact with governors and state legislators to defeat violent crime in every state across the country.",
+      "title": "Fact Sheet: President Donald J. Trump Establishes The National Compact to Defeat Violent Crime"
+    },
+    {
+      "category": "Executive Orders",
+      "date": "2026-12-10",
+      "id": "whitehouse:387cb441ec4853af",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-10T23:46:08.227385+00:00"
+      },
+      "path": "Actions/Executive Orders/2026/12/10/Establishing_the_National_Compact_to_Defeat_Violent_Crime.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
+      "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered:",
+      "title": "Establishing the National Compact to Defeat Violent Crime"
+    },
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-10",
+      "id": "whitehouse:d8502b1c69e1a12f",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-10T23:46:07.793980+00:00"
+      },
+      "path": "Briefings/2026/12/10/Congressional_Bill_H_R_4624_Signed_into_Law.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law/",
+      "summary": "On Thursday, December 10, 2026, the President signed into law:",
+      "title": "Congressional Bill H.R. 4624 Signed into Law"
+    },
     {
       "category": "Executive Orders",
       "date": "2026-12-09",

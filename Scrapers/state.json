@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-10T06:11:27.252342+00:00",
+  "last_successful_run": "2026-12-10T23:46:10.308779+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -5842,6 +5842,17 @@
       "published": "2026-12-03T15:09:01-05:00",
       "title": "Congressional Bill H.R. 2347 Signed into Law"
     },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-10T23:46:07.793980+00:00",
+      "paths": [
+        "Briefings/2026/12/10/Congressional_Bill_H_R_4624_Signed_into_Law.md"
+      ],
+      "published": "2026-12-10T15:26:23-05:00",
+      "title": "Congressional Bill H.R. 4624 Signed into Law"
+    },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/": {
       "categories": [
         "Briefings & Statements"
@@ -10121,6 +10132,17 @@
       "published": "2026-11-20T10:39:53-05:00",
       "title": "President Trump Brings Home Billions in Economic Growth and Strengthens America\u2019s Security"
     },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/": {
+      "categories": [
+        "Fact Sheets"
+      ],
+      "last_accessed": "2026-12-10T23:46:08.641599+00:00",
+      "paths": [
+        "Fact Sheets/2026/12/10/Fact_Sheet_President_Donald_J_Trump_Establishes_The_National_Compact_to_Defeat_Violent_Crime.md"
+      ],
+      "published": "2026-12-10T11:14:20-05:00",
+      "title": "Fact Sheet: President Donald J. Trump Establishes The National Compact to Defeat Violent Crime"
+    },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture/": {
       "categories": [
         "Fact Sheets"
@@ -10131,6 +10153,17 @@
       ],
       "published": "2026-12-04T20:24:08-05:00",
       "title": "Fact Sheet: President Donald J. Trump Preserves American Icon John Wayne\u2019s Legacy Against Radicals Who Seek to Tear Down American Culture"
+    },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/": {
+      "categories": [
+        "Fact Sheets"
+      ],
+      "last_accessed": "2026-12-10T23:46:06.548655+00:00",
+      "paths": [
+        "Fact Sheets/2026/12/10/Fact_Sheet_President_Donald_J_Trump_Protects_Americans_from_Foreign_Extremism_Entering_Our_Country.md"
+      ],
+      "published": "2026-12-10T16:39:08-05:00",
+      "title": "Fact Sheet: President Donald J. Trump Protects Americans from Foreign Extremism Entering Our Country"
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/": {
       "categories": [
@@ -18039,6 +18072,18 @@
       "published": "2026-11-10T16:12:15-05:00",
       "title": "VETERANS DAY, 2026"
     },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/": {
+      "categories": [
+        "Presidential Actions",
+        "Executive Orders"
+      ],
+      "last_accessed": "2026-12-10T23:46:08.227385+00:00",
+      "paths": [
+        "Actions/Executive Orders/2026/12/10/Establishing_the_National_Compact_to_Defeat_Violent_Crime.md"
+      ],
+      "published": "2026-12-10T11:14:28-05:00",
+      "title": "Establishing the National Compact to Defeat Violent Crime"
+    },
     "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/": {
       "categories": [
         "Presidential Actions",
@@ -18062,6 +18107,18 @@
       ],
       "published": "2026-12-03T15:24:00-05:00",
       "title": "Nominations Sent to the Senate"
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/": {
+      "categories": [
+        "Presidential Actions",
+        "Proclamations"
+      ],
+      "last_accessed": "2026-12-10T23:46:06.968409+00:00",
+      "paths": [
+        "Actions/Proclamations/2026/12/10/Protecting_Americans_from_Foreign_Extremism.md"
+      ],
+      "published": "2026-12-10T16:28:29-05:00",
+      "title": "Protecting Americans from Foreign Extremism"
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/": {
       "categories": [
@@ -25951,6 +26008,17 @@
       ],
       "published": "2026-12-06T18:41:50-05:00",
       "title": "Ambassador Waltz, Attorney General Blanche Take President Trump\u2019s Winning Record to the Sunday Shows"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-10T23:46:07.385420+00:00",
+      "paths": [
+        "Releases/2026/12/10/Gas_Prices_Plunge_as_President_Trumps_Energy_Dominance_Agenda_Delivers_Real_Relief.md"
+      ],
+      "published": "2026-12-10T15:41:17-05:00",
+      "title": "Gas Prices Plunge as President Trump\u2019s Energy Dominance Agenda Delivers Real Relief"
     },
     "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/": {
       "categories": [
