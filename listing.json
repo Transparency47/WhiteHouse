@@ -1,6 +1,45 @@
 {
-  "generatedAt": "2026-12-09T15:59:38.023353+00:00",
+  "generatedAt": "2026-12-10T06:11:31.297067+00:00",
   "records": [
+    {
+      "category": "Executive Orders",
+      "date": "2026-12-09",
+      "id": "whitehouse:4d82bbe956252791",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-10T06:11:25.241095+00:00"
+      },
+      "path": "Actions/Executive Orders/2026/12/09/Providing_An_Order_Of_Succession_Within_The_Department_of_Justice.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/",
+      "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including the Federal Vacancies Reform Act of 1998, 5 U.S.C. 3345 *et seq*. (the \u201cAct\u201d), it is hereby ordered:",
+      "title": "Providing An Order Of Succession Within The Department of Justice"
+    },
+    {
+      "category": "Releases",
+      "date": "2026-12-09",
+      "id": "whitehouse:7073fd40d6f8632e",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-10T06:11:25.644364+00:00"
+      },
+      "path": "Releases/2026/12/09/President_Trump_Ends_Bidens_Race_Based_Contracting_Racket.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/president-trump-ends-bidens-race-based-contracting-racket/",
+      "summary": "**President Donald J. Trump has delivered another huge win, [restoring basic fairness](https://www.dailywire.com/news/feds-to-give-white-contractors-disadvantaged-status-due-to-past-discrimination) to one of the federal government\u2019s biggest contracting programs.**",
+      "title": "President Trump Ends Biden\u2019s Race-Based Contracting Racket"
+    },
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-09",
+      "id": "whitehouse:56ab12a60ea03fdb",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-10T06:11:26.040172+00:00"
+      },
+      "path": "Briefings/2026/12/09/Congressional_Bills_H_R_973_H_R_1190_H_R_2478_H_R_5235_H_R_9496_and_H_R_1155_Signed_into_Law.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law/",
+      "summary": "On Wednesday, December 9, 2026, the President signed into law:",
+      "title": "Congressional Bills H.R. 973, H.R. 1190, H.R. 2478, H.R. 5235, H.R. 9496, and H.R. 1155 Signed into Law"
+    },
     {
       "category": "Releases",
       "date": "2026-12-08",

@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-09T15:59:35.072338+00:00",
+  "last_successful_run": "2026-12-10T06:11:27.252342+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -5852,6 +5852,17 @@
       ],
       "published": "2026-12-02T19:10:30-05:00",
       "title": "Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-10T06:11:26.040172+00:00",
+      "paths": [
+        "Briefings/2026/12/09/Congressional_Bills_H_R_973_H_R_1190_H_R_2478_H_R_5235_H_R_9496_and_H_R_1155_Signed_into_Law.md"
+      ],
+      "published": "2026-12-09T15:15:56-05:00",
+      "title": "Congressional Bills H.R. 973, H.R. 1190, H.R. 2478, H.R. 5235, H.R. 9496, and H.R. 1155 Signed into Law"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/": {
       "categories": [
@@ -18052,6 +18063,18 @@
       "published": "2026-12-03T15:24:00-05:00",
       "title": "Nominations Sent to the Senate"
     },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/": {
+      "categories": [
+        "Presidential Actions",
+        "Executive Orders"
+      ],
+      "last_accessed": "2026-12-10T06:11:25.241095+00:00",
+      "paths": [
+        "Actions/Executive Orders/2026/12/09/Providing_An_Order_Of_Succession_Within_The_Department_of_Justice.md"
+      ],
+      "published": "2026-12-09T16:07:53-05:00",
+      "title": "Providing An Order Of Succession Within The Department of Justice"
+    },
     "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/": {
       "categories": [
         "Presidential Actions",
@@ -25961,6 +25984,17 @@
       ],
       "published": "2026-12-05T20:55:30-05:00",
       "title": "President Trump Delivers Historic Investment in American Technological Dominance"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/president-trump-ends-bidens-race-based-contracting-racket/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-10T06:11:25.644364+00:00",
+      "paths": [
+        "Releases/2026/12/09/President_Trump_Ends_Bidens_Race_Based_Contracting_Racket.md"
+      ],
+      "published": "2026-12-09T15:45:13-05:00",
+      "title": "President Trump Ends Biden\u2019s Race-Based Contracting Racket"
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/": {
       "categories": [
