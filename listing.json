@@ -1,6 +1,32 @@
 {
-  "generatedAt": "2026-12-12T06:57:35.603569+00:00",
+  "generatedAt": "2026-12-12T22:59:42.355227+00:00",
   "records": [
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-12",
+      "id": "whitehouse:75a41905a5d1b63a",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-12T22:59:38.262067+00:00"
+      },
+      "path": "Briefings/2026/12/12/Presidential_Message_on_the_Feast_of_Our_Lady_of_Guadalupe.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/",
+      "summary": "Today, I send my best wishes to every American celebrating the Feast of Our Lady of Guadalupe\u2014the \u201cPatroness of the Americas,\u201d a beloved figure in the Hispanic American community and an enduring inspiration of faith for millions of souls in the United States and all across the We",
+      "title": "Presidential Message on the Feast of Our Lady of Guadalupe"
+    },
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-12",
+      "id": "whitehouse:775219f6e2355bd6",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-12T22:59:37.872092+00:00"
+      },
+      "path": "Briefings/2026/12/12/Congressional_Bill_H_R_1520_Signed_into_Law.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+      "summary": "On Saturday, December 12, 2026, the President signed into law:",
+      "title": "Congressional Bill H.R. 1520 Signed into Law"
+    },
     {
       "category": "Executive Orders",
       "date": "2026-12-11",

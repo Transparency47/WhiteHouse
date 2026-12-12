@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-12T06:57:33.563240+00:00",
+  "last_successful_run": "2026-12-12T22:59:39.961965+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -5831,6 +5831,17 @@
       "published": "2026-11-19T08:53:04-05:00",
       "title": "U.S.-Russia-China Heads of State Declaration toward Peace"
     },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-12T22:59:37.872092+00:00",
+      "paths": [
+        "Briefings/2026/12/12/Congressional_Bill_H_R_1520_Signed_into_Law.md"
+      ],
+      "published": "2026-12-12T12:51:38-05:00",
+      "title": "Congressional Bill H.R. 1520 Signed into Law"
+    },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/": {
       "categories": [
         "Briefings & Statements"
@@ -5951,6 +5962,17 @@
       ],
       "published": "2026-12-02T19:13:52-05:00",
       "title": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-12T22:59:38.262067+00:00",
+      "paths": [
+        "Briefings/2026/12/12/Presidential_Message_on_the_Feast_of_Our_Lady_of_Guadalupe.md"
+      ],
+      "published": "2026-12-12T12:09:00-05:00",
+      "title": "Presidential Message on the Feast of Our Lady of Guadalupe"
     },
     "https://www.whitehouse.gov/fact-sheets/2025/01/fact-sheet-executive-order-to-establish-united-states-leadership-in-digital-financial-technology/": {
       "categories": [
