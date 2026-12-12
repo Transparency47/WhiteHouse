@@ -1,6 +1,71 @@
 {
-  "generatedAt": "2026-12-11T13:55:57.377176+00:00",
+  "generatedAt": "2026-12-12T06:57:35.603569+00:00",
   "records": [
+    {
+      "category": "Executive Orders",
+      "date": "2026-12-11",
+      "id": "whitehouse:4a6aefbc844fa63a",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-12T06:57:31.651554+00:00"
+      },
+      "path": "Actions/Executive Orders/2026/12/11/Providing_for_the_Closing_of_Executive_Departments_and_Agencies_of_the_Federal_Government_on_December_24_2026.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
+      "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered:",
+      "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026"
+    },
+    {
+      "category": "Presidential Memoranda",
+      "date": "2026-12-11",
+      "id": "whitehouse:202b2bfe11105e20",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-12T06:57:30.879932+00:00"
+      },
+      "path": "Actions/Memoranda/2026/12/11/Presidential_Permit_Authorizing_the_General_Service_Administration_to_Construct_Maintain_And_Operate_the_Douglas_Commercial_Land_Port_of_Entry.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
+      "summary": "AUTHORIZING THE GENERAL SERVICES ADMINISTRATION TO CONSTRUCT, MAINTAIN, AND OPERATE THE DOUGLAS COMMERCIAL LAND PORT OF ENTRY",
+      "title": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry"
+    },
+    {
+      "category": "Releases",
+      "date": "2026-12-11",
+      "id": "whitehouse:b29bf63512cc7ec9",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-12T06:57:32.423848+00:00"
+      },
+      "path": "Releases/2026/12/11/President_Trump_Scores_Major_Wins_for_the_American_People_in_a_Week_of_Bold_Action.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action/",
+      "summary": "**President Donald J. Trump has once again delivered for the American people, securing a series of major victories this week that put American citizens first, restore fairness, protect national security, and reverse years of failed policies.** From ending discriminatory contracti",
+      "title": "President Trump Scores Major Wins for the American People in a Week of Bold Action"
+    },
+    {
+      "category": "Presidential Memoranda",
+      "date": "2026-12-11",
+      "id": "whitehouse:fe4be8e05b33c20b",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-12T06:57:31.268066+00:00"
+      },
+      "path": "Actions/Memoranda/2026/12/11/National_Security_Presidential_Memorandum_NSPM_19.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "summary": "MEMORANDUM FOR THE VICE PRESIDENT",
+      "title": "National Security Presidential Memorandum/NSPM-19"
+    },
+    {
+      "category": "Releases",
+      "date": "2026-12-11",
+      "id": "whitehouse:dd4e1b5234a67dcc",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-12T06:57:32.031744+00:00"
+      },
+      "path": "Releases/2026/12/11/AMERICAS_GAME_President_Trump_Saved_the_Date_for_the_Rivalry_That_Stands_Above_All_Others.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others/",
+      "summary": "**Tomorrow, the Army Black Knights and Navy Midshipmen meet for the [127th Army-Navy Game](https://armynavygame.com/) at MetLife Stadium \u2014 the fiercest and most storied rivalry in American sports \u2014 with President Donald J. Trump in attendance.**",
+      "title": "AMERICA\u2019S GAME: President Trump Saved the Date for the Rivalry That Stands Above All Others"
+    },
     {
       "category": "Proclamations",
       "date": "2026-12-10",

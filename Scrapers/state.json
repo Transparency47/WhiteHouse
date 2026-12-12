@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-11T13:55:53.303370+00:00",
+  "last_successful_run": "2026-12-12T06:57:33.563240+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -18096,6 +18096,18 @@
       "published": "2026-12-04T21:12:58-05:00",
       "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026"
     },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/": {
+      "categories": [
+        "Presidential Actions",
+        "Presidential Memoranda"
+      ],
+      "last_accessed": "2026-12-12T06:57:31.268066+00:00",
+      "paths": [
+        "Actions/Memoranda/2026/12/11/National_Security_Presidential_Memorandum_NSPM_19.md"
+      ],
+      "published": "2026-12-11T16:36:10-05:00",
+      "title": "National Security Presidential Memorandum/NSPM-19"
+    },
     "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/": {
       "categories": [
         "Presidential Actions",
@@ -18107,6 +18119,18 @@
       ],
       "published": "2026-12-03T15:24:00-05:00",
       "title": "Nominations Sent to the Senate"
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/": {
+      "categories": [
+        "Presidential Actions",
+        "Presidential Memoranda"
+      ],
+      "last_accessed": "2026-12-12T06:57:30.879932+00:00",
+      "paths": [
+        "Actions/Memoranda/2026/12/11/Presidential_Permit_Authorizing_the_General_Service_Administration_to_Construct_Maintain_And_Operate_the_Douglas_Commercial_Land_Port_of_Entry.md"
+      ],
+      "published": "2026-12-11T16:37:30-05:00",
+      "title": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry"
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/": {
       "categories": [
@@ -18131,6 +18155,18 @@
       ],
       "published": "2026-12-09T16:07:53-05:00",
       "title": "Providing An Order Of Succession Within The Department of Justice"
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/": {
+      "categories": [
+        "Presidential Actions",
+        "Executive Orders"
+      ],
+      "last_accessed": "2026-12-12T06:57:31.651554+00:00",
+      "paths": [
+        "Actions/Executive Orders/2026/12/11/Providing_for_the_Closing_of_Executive_Departments_and_Agencies_of_the_Federal_Government_on_December_24_2026.md"
+      ],
+      "published": "2026-12-11T16:27:29-05:00",
+      "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026"
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/": {
       "categories": [
@@ -26009,6 +26045,17 @@
       "published": "2026-12-06T18:41:50-05:00",
       "title": "Ambassador Waltz, Attorney General Blanche Take President Trump\u2019s Winning Record to the Sunday Shows"
     },
+    "https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-12T06:57:32.031744+00:00",
+      "paths": [
+        "Releases/2026/12/11/AMERICAS_GAME_President_Trump_Saved_the_Date_for_the_Rivalry_That_Stands_Above_All_Others.md"
+      ],
+      "published": "2026-12-11T16:12:32-05:00",
+      "title": "AMERICA\u2019S GAME: President Trump Saved the Date for the Rivalry That Stands Above All Others"
+    },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
       "categories": [
         "Releases"
@@ -26074,6 +26121,17 @@
       ],
       "published": "2026-12-07T16:49:31-05:00",
       "title": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-12T06:57:32.423848+00:00",
+      "paths": [
+        "Releases/2026/12/11/President_Trump_Scores_Major_Wins_for_the_American_People_in_a_Week_of_Bold_Action.md"
+      ],
+      "published": "2026-12-11T14:42:26-05:00",
+      "title": "President Trump Scores Major Wins for the American People in a Week of Bold Action"
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
       "categories": [
