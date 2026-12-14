@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-13T09:57:55.114007+00:00",
+  "generatedAt": "2026-12-14T01:41:30.200845+00:00",
   "records": [
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-13",
+      "id": "whitehouse:b437a3491105ee41",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-14T01:41:24.903270+00:00"
+      },
+      "path": "Briefings/2026/12/13/Presidential_Message_on_the_390th_Birthday_of_the_National_Guard.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",
+      "summary": "For nearly four centuries, the men and women of the National Guard have embodied the courage, devotion, and unshakeable sense of duty that represent the very best of America\u2019s Armed Forces. Today, as we celebrate the Guard\u2019s 390th anniversary, we honor its proud legacy as America",
+      "title": "Presidential Message on the 390th Birthday of the National Guard"
+    },
     {
       "category": "Briefings & Statements",
       "date": "2026-12-12",

@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-13T09:57:52.694972+00:00",
+  "last_successful_run": "2026-12-14T01:41:26.109614+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -5962,6 +5962,17 @@
       ],
       "published": "2026-12-02T19:13:52-05:00",
       "title": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-14T01:41:24.903270+00:00",
+      "paths": [
+        "Briefings/2026/12/13/Presidential_Message_on_the_390th_Birthday_of_the_National_Guard.md"
+      ],
+      "published": "2026-12-13T16:43:23-05:00",
+      "title": "Presidential Message on the 390th Birthday of the National Guard"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/": {
       "categories": [
