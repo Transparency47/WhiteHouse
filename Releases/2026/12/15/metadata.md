@@ -36,3 +36,12 @@
 - Date accessed: 2026-12-16T06:54:37.951449+00:00
 - Markdown filename: Through_Strong_Leadership_President_Trump_Delivers_American_Energy_Dominance_and_Unleashes_American_Innovation.md
 
+## President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America
+
+- URL: https://www.whitehouse.gov/releases/2026/12/blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/
+- Title: President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America
+- Category: Releases
+- Date published: 2026-12-15T22:20:42-05:00
+- Date accessed: 2026-12-16T17:48:14.454869+00:00
+- Markdown filename: President_Trumps_Blockbuster_G20_Summit_Delivers_Historic_Trade_and_Security_Wins_for_America_04fa3f37.md
+
