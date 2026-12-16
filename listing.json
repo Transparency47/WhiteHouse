@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:48:19.172669+00:00",
+  "generatedAt": "2026-12-16T23:47:59.810620+00:00",
   "records": [
     {
       "category": "Releases",
@@ -13,6 +13,32 @@
       "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/",
       "summary": "Director of National Intelligence Jay Clayton urged Congress to immediately reauthorize Section 702 of the Foreign Intelligence Surveillance Act \u2013 issuing a dire warning that failure to act immediately could cause one of America\u2019s most valuable sources of foreign intelligence to ",
       "title": "\u201cTime Has Now Run Out\u201d DNI Jay Clayton Issues Grave Warning to Congress, Urging Immediate Reauthorization of Critical National Security Tool"
+    },
+    {
+      "category": "Fact Sheets",
+      "date": "2026-12-16",
+      "id": "whitehouse:7b5f9ae89c8857ed",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-16T23:47:55.764131+00:00"
+      },
+      "path": "Fact Sheets/2026/12/16/President_Trumps_Strong_Leadership_Delivers_Billions_in_Deals_for_Americans_at_G20_Miami.md",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/",
+      "summary": "**DELIVERING EXTRAORDINARY DEALS TO STRENGTHEN AMERICAN JOBS AND U.S. LEADERSHIP:** President Donald J. Trump concluded G20 Miami, where he completed historic trade deals to increase American exports and remove barriers to market access; secured nearly $700 billion in new commerc",
+      "title": "President Trump\u2019s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami"
+    },
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-16",
+      "id": "whitehouse:b28f9c1e74abb670",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-16T23:47:55.358787+00:00"
+      },
+      "path": "Briefings/2026/12/16/JOINT_STATEMENT_ON_FRAMEWORK_FOR_UNITED_STATES_COLOMBIA_AGREEMENT_ON_RECIPROCAL_TRADE.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/",
+      "summary": "The United States of America (the United States) and the Republic of Colombia (Colombia) have substantially concluded negotiation of an **Agreement on Reciprocal Trade** (Agreement) that further strengthens our bilateral economic and security relationship. The Agreement will buil",
+      "title": "JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE"
     },
     {
       "category": "Briefings & Statements",

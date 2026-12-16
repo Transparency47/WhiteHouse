@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-16T17:48:16.148286+00:00",
+  "last_successful_run": "2026-12-16T23:47:57.522014+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -5974,6 +5974,17 @@
       "published": "2026-12-14T15:56:23-05:00",
       "title": "Joint Statement on an Agreement Between the United States of America and the Socialist Republic of Viet Nam on Reciprocal, Fair, and Balanced Trade"
     },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-16T23:47:55.358787+00:00",
+      "paths": [
+        "Briefings/2026/12/16/JOINT_STATEMENT_ON_FRAMEWORK_FOR_UNITED_STATES_COLOMBIA_AGREEMENT_ON_RECIPROCAL_TRADE.md"
+      ],
+      "published": "2026-12-16T17:53:48-05:00",
+      "title": "JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE"
+    },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/": {
       "categories": [
         "Briefings & Statements"
@@ -10285,6 +10296,17 @@
       ],
       "published": "2026-12-03T15:17:30-05:00",
       "title": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law"
+    },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
+      "categories": [
+        "Fact Sheets"
+      ],
+      "last_accessed": "2026-12-16T23:47:55.764131+00:00",
+      "paths": [
+        "Fact Sheets/2026/12/16/President_Trumps_Strong_Leadership_Delivers_Billions_in_Deals_for_Americans_at_G20_Miami.md"
+      ],
+      "published": "2026-12-16T15:30:00-05:00",
+      "title": "President Trump\u2019s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami"
     },
     "https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism/": {
       "categories": [
