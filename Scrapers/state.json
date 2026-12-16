@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-15T13:12:32.302620+00:00",
+  "last_successful_run": "2026-12-16T06:54:40.732393+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -5941,6 +5941,17 @@
       "published": "2026-12-02T12:15:43-05:00",
       "title": "First Lady Melania Trump: Today\u2019s Acts of Generosity Can Inspire Tomorrow\u2019s Innovators"
     },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-16T06:54:36.766753+00:00",
+      "paths": [
+        "Briefings/2026/12/15/First_Lady_Melania_Trumps_Fostering_the_Future_Togethers_G20_Leaders_Summit_Features_Private_Sector_Tech_Companies_Google_Zoom_Intel.md"
+      ],
+      "published": "2026-12-15T15:07:44-05:00",
+      "title": "First Lady Melania Trump\u2019s Fostering the Future Together\u2019s G20 Leaders\u2019 Summit Features Private Sector Tech Companies: Google, Zoom, Intel"
+    },
     "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/": {
       "categories": [
         "Briefings & Statements"
@@ -5951,6 +5962,17 @@
       ],
       "published": "2026-12-14T15:56:23-05:00",
       "title": "Joint Statement on an Agreement Between the United States of America and the Socialist Republic of Viet Nam on Reciprocal, Fair, and Balanced Trade"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-16T06:54:36.364896+00:00",
+      "paths": [
+        "Briefings/2026/12/15/Presidential_Message_on_Bill_of_Rights_Day.md"
+      ],
+      "published": "2026-12-15T15:13:33-05:00",
+      "title": "Presidential Message on Bill of Rights Day"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/": {
       "categories": [
@@ -10230,6 +10252,17 @@
       ],
       "published": "2026-12-10T16:39:08-05:00",
       "title": "Fact Sheet: President Donald J. Trump Protects Americans from Foreign Extremism Entering Our Country"
+    },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-strengthens-american-cybersecurity-in-the-era-of-super-intelligence/": {
+      "categories": [
+        "Fact Sheets"
+      ],
+      "last_accessed": "2026-12-16T06:54:39.157696+00:00",
+      "paths": [
+        "Fact Sheets/2026/12/11/Fact_Sheet_President_Donald_J_Trump_Strengthens_American_Cybersecurity_in_the_Era_of_Super_Intelligence.md"
+      ],
+      "published": "2026-12-11T17:34:00-05:00",
+      "title": "Fact Sheet: President Donald J. Trump Strengthens American Cybersecurity in the Era of Super Intelligence"
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/": {
       "categories": [
@@ -18138,6 +18171,18 @@
       "published": "2026-11-10T16:12:15-05:00",
       "title": "VETERANS DAY, 2026"
     },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
+      "categories": [
+        "Presidential Actions",
+        "Proclamations"
+      ],
+      "last_accessed": "2026-12-16T06:54:37.161599+00:00",
+      "paths": [
+        "Actions/Proclamations/2026/12/15/Doral_Declaration.md"
+      ],
+      "published": "2026-12-15T14:34:10-05:00",
+      "title": "Doral Declaration"
+    },
     "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/": {
       "categories": [
         "Presidential Actions",
@@ -18245,6 +18290,18 @@
       ],
       "published": "2026-12-04T20:40:31-05:00",
       "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE"
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/": {
+      "categories": [
+        "Presidential Actions",
+        "Proclamations"
+      ],
+      "last_accessed": "2026-12-16T06:54:38.339990+00:00",
+      "paths": [
+        "Actions/Proclamations/2026/12/15/The_Trump_Route_for_International_Peace_and_Prosperity_Accords_Declaration.md"
+      ],
+      "published": "2026-12-15T11:07:33-05:00",
+      "title": "The Trump Route for International Peace and Prosperity Accords Declaration"
     },
     "https://www.whitehouse.gov/releases/2025/02/america-is-back-and-president-trump-is-just-getting-started/": {
       "categories": [
@@ -26122,6 +26179,17 @@
       "published": "2026-12-11T16:12:32-05:00",
       "title": "AMERICA\u2019S GAME: President Trump Saved the Date for the Rivalry That Stands Above All Others"
     },
+    "https://www.whitehouse.gov/releases/2026/12/defend-our-nation-protect-our-troops-and-secure-our-homeland-the-time-to-reauthorize-fisa-section-702-is-now/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-16T06:54:35.975677+00:00",
+      "paths": [
+        "Releases/2026/12/15/Defend_Our_Nation_Protect_our_Troops_and_Secure_Our_Homeland_The_Time_to_Reauthorize_FISA_Section_702_Is_Now.md"
+      ],
+      "published": "2026-12-15T18:17:19-05:00",
+      "title": "Defend Our Nation, Protect our Troops, and Secure Our Homeland: The Time to Reauthorize FISA Section 702 Is Now"
+    },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
       "categories": [
         "Releases"
@@ -26165,6 +26233,17 @@
       ],
       "published": "2026-12-01T23:28:28-05:00",
       "title": "\u201cMost Significant Bipartisan Victory in Decades\u201d: Congress Sends Landmark Permitting Reform to President Trump\u2019s Desk"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/newsoms-gutless-mercy-for-killers-scheme-rebuked-by-california-supreme-court/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-16T06:54:37.553570+00:00",
+      "paths": [
+        "Releases/2026/12/15/Newsoms_Gutless_Mercy_for_Killers_Scheme_Rebuked_by_California_Supreme_Court.md"
+      ],
+      "published": "2026-12-15T14:01:01-05:00",
+      "title": "Newsom\u2019s Gutless Mercy-for-Killers Scheme Rebuked by California Supreme Court"
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/": {
       "categories": [
@@ -26221,6 +26300,17 @@
       "published": "2026-12-03T20:39:15-05:00",
       "title": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again"
     },
+    "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-16T06:54:35.569503+00:00",
+      "paths": [
+        "Releases/2026/12/15/President_Trumps_Blockbuster_G20_Summit_Delivers_Historic_Trade_and_Security_Wins_for_America.md"
+      ],
+      "published": "2026-12-15T22:20:42-05:00",
+      "title": "President Trump\u2019s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America"
+    },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/": {
       "categories": [
         "Releases"
@@ -26253,6 +26343,17 @@
       ],
       "published": "2026-12-02T19:49:26-05:00",
       "title": "TDS in Action: Democrat Governors Block Student Scholarships and Foster Kids\u2019 Savings"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-16T06:54:37.951449+00:00",
+      "paths": [
+        "Releases/2026/12/15/Through_Strong_Leadership_President_Trump_Delivers_American_Energy_Dominance_and_Unleashes_American_Innovation.md"
+      ],
+      "published": "2026-12-15T12:58:10-05:00",
+      "title": "Through Strong Leadership, President Trump Delivers American Energy Dominance and Unleashes American Innovation"
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/": {
       "categories": [
