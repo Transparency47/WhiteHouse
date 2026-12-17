@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-17T11:28:11.072985+00:00",
+  "generatedAt": "2026-12-17T17:42:57.271986+00:00",
   "records": [
+    {
+      "category": "Fact Sheets",
+      "date": "2026-12-17",
+      "id": "whitehouse:e2882b9ac0284ab6",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-17T17:42:52.977635+00:00"
+      },
+      "path": "Fact Sheets/2026/12/17/President_Trump_Calls_on_Congress_to_Pass_The_Epstein_Victims_Bill_of_Rights.md",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/",
+      "summary": "President Donald J. Trump is calling on Congress to pass the **Epstein Victims Bill of Rights**, legislation that puts victims first, strengthens accountability, and protects the constitutional safeguards necessary for the Department of Justice (DOJ) to pursue justice. President ",
+      "title": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights"
+    },
     {
       "category": "Releases",
       "date": "2026-12-16",
