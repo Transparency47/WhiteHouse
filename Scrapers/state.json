@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-17T04:52:53.813089+00:00",
+  "last_successful_run": "2026-12-17T11:28:06.951300+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -5841,6 +5841,17 @@
       ],
       "published": "2026-12-12T12:51:38-05:00",
       "title": "Congressional Bill H.R. 1520 Signed into Law"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-17T11:28:05.715823+00:00",
+      "paths": [
+        "Briefings/2026/12/16/Congressional_Bill_H_R_185_Vetoed.md"
+      ],
+      "published": "2026-12-16T23:58:36-05:00",
+      "title": "Congressional Bill H.R. 185 Vetoed"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/": {
       "categories": [

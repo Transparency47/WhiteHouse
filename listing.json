@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:52:55.869493+00:00",
+  "generatedAt": "2026-12-17T11:28:11.072985+00:00",
   "records": [
     {
       "category": "Releases",
@@ -52,6 +52,19 @@
       "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
       "summary": "The United States Senate passed the *Fostering the Future Act*, marking a significant legislative achievement after months of determined advocacy by First Lady Melania Trump on behalf of America\u2019s foster youth.",
       "title": "First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law"
+    },
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-16",
+      "id": "whitehouse:552053c559902e0a",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-17T11:28:05.715823+00:00"
+      },
+      "path": "Briefings/2026/12/16/Congressional_Bill_H_R_185_Vetoed.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+      "summary": "TO THE HOUSE OF REPRESENTATIVES:",
+      "title": "Congressional Bill H.R. 185 Vetoed"
     },
     {
       "category": "Releases",

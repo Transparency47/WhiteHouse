@@ -18,3 +18,12 @@
 - Date accessed: 2026-12-16T23:47:55.358787+00:00
 - Markdown filename: JOINT_STATEMENT_ON_FRAMEWORK_FOR_UNITED_STATES_COLOMBIA_AGREEMENT_ON_RECIPROCAL_TRADE.md
 
+## Congressional Bill H.R. 185 Vetoed
+
+- URL: https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/
+- Title: Congressional Bill H.R. 185 Vetoed
+- Category: Briefings & Statements
+- Date published: 2026-12-16T23:58:36-05:00
+- Date accessed: 2026-12-17T11:28:05.715823+00:00
+- Markdown filename: Congressional_Bill_H_R_185_Vetoed.md
+
