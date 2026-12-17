@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:42:57.271986+00:00",
+  "generatedAt": "2026-12-17T21:50:28.127228+00:00",
   "records": [
     {
       "category": "Fact Sheets",
@@ -13,6 +13,19 @@
       "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/",
       "summary": "President Donald J. Trump is calling on Congress to pass the **Epstein Victims Bill of Rights**, legislation that puts victims first, strengthens accountability, and protects the constitutional safeguards necessary for the Department of Justice (DOJ) to pursue justice. President ",
       "title": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights"
+    },
+    {
+      "category": "Releases",
+      "date": "2026-12-17",
+      "id": "whitehouse:734d535e9a16471c",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-17T21:50:23.953919+00:00"
+      },
+      "path": "Releases/2026/12/17/At_Historic_Pace_the_Trump_Administration_Is_Racking_Up_Big_Wins_on_Security_Trade_Energy_and_More.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/",
+      "summary": "**Under President Donald J. Trump, the Administration is delivering results at a scale and speed unmatched by any previous White House.** From securing hundreds of billions of dollars in new purchases of American goods and uniting nearly every G20 nation behind the pro-growth Dor",
+      "title": "At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More"
     },
     {
       "category": "Releases",
