@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-18T14:43:59.851265+00:00",
+  "generatedAt": "2026-12-18T19:31:08.904365+00:00",
   "records": [
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-17",
+      "id": "whitehouse:c3718c939d4fb91d",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-18T19:31:03.496070+00:00"
+      },
+      "path": "Briefings/2026/12/17/Presidential_Message_on_Wright_Brothers_Day.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/",
+      "summary": "On December 17, 1903, on the sands near Kitty Hawk, North Carolina, the Wright brothers achieved what generations had once considered impossible\u2014the first powered, controlled flight of an airplane. This Wright Brothers Day, we honor the legacies of Orville and Wilbur Wright, two ",
+      "title": "Presidential Message on Wright Brothers Day"
+    },
     {
       "category": "Fact Sheets",
       "date": "2026-12-17",

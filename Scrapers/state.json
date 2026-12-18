@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-18T14:43:56.778317+00:00",
+  "last_successful_run": "2026-12-18T19:31:04.777201+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -6061,6 +6061,17 @@
       ],
       "published": "2026-12-12T12:09:00-05:00",
       "title": "Presidential Message on the Feast of Our Lady of Guadalupe"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-18T19:31:03.496070+00:00",
+      "paths": [
+        "Briefings/2026/12/17/Presidential_Message_on_Wright_Brothers_Day.md"
+      ],
+      "published": "2026-12-17T12:00:00-05:00",
+      "title": "Presidential Message on Wright Brothers Day"
     },
     "https://www.whitehouse.gov/fact-sheets/2025/01/fact-sheet-executive-order-to-establish-united-states-leadership-in-digital-financial-technology/": {
       "categories": [
