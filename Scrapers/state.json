@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-18T19:31:04.777201+00:00",
+  "last_successful_run": "2026-12-18T23:23:10.309776+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -26212,6 +26212,17 @@
       "published": "2026-11-20T17:57:43-05:00",
       "title": "WHAT THEY ARE SAYING: Send the Bipartisan American Affordability and Jobs Act to President Trump\u2019s Desk"
     },
+    "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-18T23:23:08.098542+00:00",
+      "paths": [
+        "Releases/2026/12/18/25_America_First_Wins_This_Week.md"
+      ],
+      "published": "2026-12-18T18:11:23-05:00",
+      "title": "25 America First Wins This Week"
+    },
     "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/": {
       "categories": [
         "Releases"
@@ -26233,6 +26244,17 @@
       ],
       "published": "2026-12-06T18:41:50-05:00",
       "title": "Ambassador Waltz, Attorney General Blanche Take President Trump\u2019s Winning Record to the Sunday Shows"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-18T23:23:08.490773+00:00",
+      "paths": [
+        "Releases/2026/12/18/America_First_at_Work_President_Trump_Fortified_American_Energy_Dominance_and_Revived_American_Manufacturing_with_U_S_Korea_Deals.md"
+      ],
+      "published": "2026-12-18T14:39:43-05:00",
+      "title": "America First at Work \u2013 President Trump Fortified American Energy Dominance and Revived American Manufacturing with U.S.-Korea Deals"
     },
     "https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others/": {
       "categories": [

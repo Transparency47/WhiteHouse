@@ -1,6 +1,32 @@
 {
-  "generatedAt": "2026-12-18T19:31:08.904365+00:00",
+  "generatedAt": "2026-12-18T23:23:12.748207+00:00",
   "records": [
+    {
+      "category": "Releases",
+      "date": "2026-12-18",
+      "id": "whitehouse:9dc8676b4394b8f8",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-18T23:23:08.490773+00:00"
+      },
+      "path": "Releases/2026/12/18/America_First_at_Work_President_Trump_Fortified_American_Energy_Dominance_and_Revived_American_Manufacturing_with_U_S_Korea_Deals.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/",
+      "summary": "President Donald J. Trump is delivering real results for the American people through his strong relationship with the Republic of Korea \u2013 ensuring fair trade, modernizing our alliance, and securing hundreds of billions of dollars of investments for American energy, shipbuilding, ",
+      "title": "America First at Work \u2013 President Trump Fortified American Energy Dominance and Revived American Manufacturing with U.S.-Korea Deals"
+    },
+    {
+      "category": "Releases",
+      "date": "2026-12-18",
+      "id": "whitehouse:6c4611edd59f9eef",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-18T23:23:08.098542+00:00"
+      },
+      "path": "Releases/2026/12/18/25_America_First_Wins_This_Week.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/",
+      "summary": "**Under President Donald J. Trump, America is winning again at a pace and scale that the old political class never dreamed possible.** This is what putting America First looks like: secure borders, American energy dominance, reshoring manufacturing, protecting our kids, and deliv",
+      "title": "25 America First Wins This Week"
+    },
     {
       "category": "Briefings & Statements",
       "date": "2026-12-17",
