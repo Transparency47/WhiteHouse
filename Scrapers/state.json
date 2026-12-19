@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-19T19:32:45.382530+00:00",
+  "last_successful_run": "2026-12-19T22:48:35.740354+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -26497,6 +26497,17 @@
       ],
       "published": "2026-12-01T11:30:15-05:00",
       "title": "Trump Accounts Top $9 Billion as Millions of American Children Gain a Financial Head Start"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-19T22:48:34.559486+00:00",
+      "paths": [
+        "Releases/2026/12/19/Trump_Administration_Ends_the_Refugee_Status_of_Somali_Nationals.md"
+      ],
+      "published": "2026-12-19T15:11:03-05:00",
+      "title": "Trump Administration Ends the Refugee Status of Somali Nationals"
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways/": {
       "categories": [

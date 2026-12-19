@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-19T19:32:48.394274+00:00",
+  "generatedAt": "2026-12-19T22:48:37.927003+00:00",
   "records": [
+    {
+      "category": "Releases",
+      "date": "2026-12-19",
+      "id": "whitehouse:2c9185a277e507f7",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-19T22:48:34.559486+00:00"
+      },
+      "path": "Releases/2026/12/19/Trump_Administration_Ends_the_Refugee_Status_of_Somali_Nationals.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
+      "summary": "President Donald J. Trump and Secretary of State Marco Rubio have taken decisive action to clear the way for the Department of Homeland Security (DHS) to initiate deportation proceedings against [thousands of Somali nationals](https://www.foxnews.com/politics/thousands-somalis-ac",
+      "title": "Trump Administration Ends the Refugee Status of Somali Nationals"
+    },
     {
       "category": "Fact Sheets",
       "date": "2026-12-18",
