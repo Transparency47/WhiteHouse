@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-18T23:23:10.309776+00:00",
+  "last_successful_run": "2026-12-19T04:07:57.544631+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -10318,6 +10318,17 @@
       ],
       "published": "2026-12-03T15:17:30-05:00",
       "title": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law"
+    },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/": {
+      "categories": [
+        "Fact Sheets"
+      ],
+      "last_accessed": "2026-12-19T04:07:55.935912+00:00",
+      "paths": [
+        "Fact Sheets/2026/12/18/Fact_Sheet_Trump_Administration_Terminates_Refugee_Status_for_Somali_Nationals.md"
+      ],
+      "published": "2026-12-18T21:12:18-05:00",
+      "title": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals"
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/": {
       "categories": [

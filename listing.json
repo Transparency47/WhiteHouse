@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-18T23:23:12.748207+00:00",
+  "generatedAt": "2026-12-19T04:08:00.006278+00:00",
   "records": [
+    {
+      "category": "Fact Sheets",
+      "date": "2026-12-18",
+      "id": "whitehouse:2772569bf2fec6ef",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-19T04:07:55.935912+00:00"
+      },
+      "path": "Fact Sheets/2026/12/18/Fact_Sheet_Trump_Administration_Terminates_Refugee_Status_for_Somali_Nationals.md",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/",
+      "summary": "**PROTECTING AMERICANS FROM NATIONAL SECURITY AND PUBLIC SAFETY THREATS:** President Donald J. Trump is taking decisive action to protect American communities, confront national security threats, crack down on crime, and stop those exploiting American taxpayers and costing our co",
+      "title": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals"
+    },
     {
       "category": "Releases",
       "date": "2026-12-18",
