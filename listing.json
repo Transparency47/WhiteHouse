@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-20T23:06:51.849068+00:00",
+  "generatedAt": "2026-12-21T04:18:54.233015+00:00",
   "records": [
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-20",
+      "id": "whitehouse:b22b415ac3932496",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-21T04:18:48.852427+00:00"
+      },
+      "path": "Briefings/2026/12/20/Presidential_Message_on_the_Seventh_Birthday_of_the_United_States_Space_Force.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/",
+      "summary": "For more than 250 years, our country has drawn its strength from the brilliance and courage of American warriors who have fought for our freedom on land, at sea, and in the air. Today, on the seventh anniversary of the establishment of the United States Space Force, we celebrate ",
+      "title": "Presidential Message on the Seventh Birthday of the United States Space Force"
+    },
     {
       "category": "Releases",
       "date": "2026-12-20",

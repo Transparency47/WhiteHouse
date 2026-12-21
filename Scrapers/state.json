@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-20T23:06:49.726938+00:00",
+  "last_successful_run": "2026-12-21T04:18:50.067302+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -6061,6 +6061,17 @@
       ],
       "published": "2026-12-12T12:09:00-05:00",
       "title": "Presidential Message on the Feast of Our Lady of Guadalupe"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-21T04:18:48.852427+00:00",
+      "paths": [
+        "Briefings/2026/12/20/Presidential_Message_on_the_Seventh_Birthday_of_the_United_States_Space_Force.md"
+      ],
+      "published": "2026-12-20T20:42:46-05:00",
+      "title": "Presidential Message on the Seventh Birthday of the United States Space Force"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/": {
       "categories": [
