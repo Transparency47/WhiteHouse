@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-21T12:39:17.249004+00:00",
+  "last_successful_run": "2026-12-21T21:28:27.589409+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -26508,6 +26508,17 @@
       ],
       "published": "2026-12-16T12:41:25-05:00",
       "title": "\u201cTime Has Now Run Out\u201d DNI Jay Clayton Issues Grave Warning to Congress, Urging Immediate Reauthorization of Critical National Security Tool"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-21T21:28:26.382278+00:00",
+      "paths": [
+        "Releases/2026/12/21/Trump_Accounts_Top_13_Billion_as_President_Trump_Urges_Parents_to_Claim_Their_Childrens_Accounts_TODAY.md"
+      ],
+      "published": "2026-12-21T15:30:05-05:00",
+      "title": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children\u2019s Accounts TODAY!"
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/": {
       "categories": [

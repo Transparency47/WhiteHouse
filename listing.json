@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-21T12:39:21.415054+00:00",
+  "generatedAt": "2026-12-21T21:28:31.738116+00:00",
   "records": [
+    {
+      "category": "Releases",
+      "date": "2026-12-21",
+      "id": "whitehouse:f4e10798892b54c0",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-21T21:28:26.382278+00:00"
+      },
+      "path": "Releases/2026/12/21/Trump_Accounts_Top_13_Billion_as_President_Trump_Urges_Parents_to_Claim_Their_Childrens_Accounts_TODAY.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+      "summary": "*\u201cTrump Accounts are like a rocket ship \u2013 it\u2019s been amazing\u2026 we\u2019re encouraging every parent to claim your child\u2019s Trump Account today. Get it fast!\u201d \u2013 [President Donald J. Trump](https://x.com/RapidResponse47/status/2135098596412256388?a=N0ywSJEMTuupuqJq8iE&s=20)*",
+      "title": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children\u2019s Accounts TODAY!"
+    },
     {
       "category": "Briefings & Statements",
       "date": "2026-12-20",
