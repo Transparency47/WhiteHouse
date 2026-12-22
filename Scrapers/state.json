@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-22T18:50:18.363401+00:00",
+  "last_successful_run": "2026-12-22T23:40:54.725571+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -10274,6 +10274,17 @@
       ],
       "published": "2026-11-20T10:39:53-05:00",
       "title": "President Trump Brings Home Billions in Economic Growth and Strengthens America\u2019s Security"
+    },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-adjusts-imports-of-anthracite-coal-into-the-united-states/": {
+      "categories": [
+        "Fact Sheets"
+      ],
+      "last_accessed": "2026-12-22T23:40:53.562209+00:00",
+      "paths": [
+        "Fact Sheets/2026/12/21/Fact_Sheet_President_Donald_J_Trump_Adjusts_Imports_of_Anthracite_Coal_into_the_United_States.md"
+      ],
+      "published": "2026-12-21T16:49:00-05:00",
+      "title": "Fact Sheet: President Donald J. Trump Adjusts Imports of Anthracite Coal into the United States"
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
       "categories": [
