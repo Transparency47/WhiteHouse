@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-21T21:28:27.589409+00:00",
+  "last_successful_run": "2026-12-22T03:02:34.677698+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -5929,6 +5929,17 @@
       ],
       "published": "2026-12-08T14:27:48-05:00",
       "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children\u2019s National Hospital"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-22T03:02:33.057399+00:00",
+      "paths": [
+        "Briefings/2026/12/21/First_Lady_Melania_Trump_Delivers_A_Year_of_Historic_Firsts_and_Lasting_Impact.md"
+      ],
+      "published": "2026-12-21T17:00:00-05:00",
+      "title": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/": {
       "categories": [
@@ -18258,6 +18269,18 @@
       ],
       "published": "2026-11-10T16:12:15-05:00",
       "title": "VETERANS DAY, 2026"
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/": {
+      "categories": [
+        "Presidential Actions",
+        "Proclamations"
+      ],
+      "last_accessed": "2026-12-22T03:02:33.461606+00:00",
+      "paths": [
+        "Actions/Proclamations/2026/12/21/ADJUSTING_IMPORTS_OF_ANTHRACITE_COAL_INTO_THE_UNITED_STATES.md"
+      ],
+      "published": "2026-12-21T16:29:20-05:00",
+      "title": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES"
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
       "categories": [

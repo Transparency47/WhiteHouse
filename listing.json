@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:28:31.738116+00:00",
+  "generatedAt": "2026-12-22T03:02:38.823577+00:00",
   "records": [
     {
       "category": "Releases",
@@ -13,6 +13,32 @@
       "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
       "summary": "*\u201cTrump Accounts are like a rocket ship \u2013 it\u2019s been amazing\u2026 we\u2019re encouraging every parent to claim your child\u2019s Trump Account today. Get it fast!\u201d \u2013 [President Donald J. Trump](https://x.com/RapidResponse47/status/2135098596412256388?a=N0ywSJEMTuupuqJq8iE&s=20)*",
       "title": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children\u2019s Accounts TODAY!"
+    },
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-21",
+      "id": "whitehouse:958247ee66222b9f",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-22T03:02:33.057399+00:00"
+      },
+      "path": "Briefings/2026/12/21/First_Lady_Melania_Trump_Delivers_A_Year_of_Historic_Firsts_and_Lasting_Impact.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/",
+      "summary": "*An Action-Oriented Transformative Agenda, Ambitious Vision, and Measurable Results*",
+      "title": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact"
+    },
+    {
+      "category": "Proclamations",
+      "date": "2026-12-21",
+      "id": "whitehouse:692e5084f004a4c6",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-22T03:02:33.461606+00:00"
+      },
+      "path": "Actions/Proclamations/2026/12/21/ADJUSTING_IMPORTS_OF_ANTHRACITE_COAL_INTO_THE_UNITED_STATES.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+      "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA",
+      "title": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES"
     },
     {
       "category": "Briefings & Statements",
