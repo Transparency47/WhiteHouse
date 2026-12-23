@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-23T19:28:25.055209+00:00",
+  "last_successful_run": "2026-12-23T23:58:11.261414+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -5831,6 +5831,17 @@
       "published": "2026-11-19T08:53:04-05:00",
       "title": "U.S.-Russia-China Heads of State Declaration toward Peace"
     },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-23T23:58:07.975401+00:00",
+      "paths": [
+        "Briefings/2026/12/23/Congressional_Bill_H_R_11270_Signed_into_Law.md"
+      ],
+      "published": "2026-12-23T17:37:59-05:00",
+      "title": "Congressional Bill H.R. 11270 Signed into Law"
+    },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/": {
       "categories": [
         "Briefings & Statements"
@@ -10329,6 +10340,28 @@
       ],
       "published": "2026-12-10T16:39:08-05:00",
       "title": "Fact Sheet: President Donald J. Trump Protects Americans from Foreign Extremism Entering Our Country"
+    },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program/": {
+      "categories": [
+        "Fact Sheets"
+      ],
+      "last_accessed": "2026-12-23T23:58:08.776322+00:00",
+      "paths": [
+        "Fact Sheets/2026/12/23/Fact_Sheet_President_Donald_J_Trump_Protects_the_Integrity_of_the_Supplemental_Nutrition_Assistance_Program.md"
+      ],
+      "published": "2026-12-23T17:06:57-05:00",
+      "title": "Fact Sheet: President Donald J. Trump Protects the Integrity of the Supplemental Nutrition Assistance Program"
+    },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/": {
+      "categories": [
+        "Fact Sheets"
+      ],
+      "last_accessed": "2026-12-23T23:58:09.171382+00:00",
+      "paths": [
+        "Fact Sheets/2026/12/23/Fact_Sheet_President_Donald_J_Trump_Signs_the_Farm_Bill_into_Law.md"
+      ],
+      "published": "2026-12-23T17:04:31-05:00",
+      "title": "Fact Sheet: President Donald J. Trump Signs the Farm Bill into Law"
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-strengthens-american-cybersecurity-in-the-era-of-super-intelligence/": {
       "categories": [
@@ -18293,6 +18326,18 @@
       "published": "2026-12-21T16:29:20-05:00",
       "title": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES"
     },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/": {
+      "categories": [
+        "Presidential Actions",
+        "Presidential Memoranda"
+      ],
+      "last_accessed": "2026-12-23T23:58:07.185532+00:00",
+      "paths": [
+        "Actions/Memoranda/2026/12/23/Continuing_to_Promote_Pro_Science_Pro_Farmer_Agricultural_Practices_and_Research.md"
+      ],
+      "published": "2026-12-23T18:25:06-05:00",
+      "title": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research"
+    },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
       "categories": [
         "Presidential Actions",
@@ -18376,6 +18421,18 @@
       ],
       "published": "2026-12-10T16:28:29-05:00",
       "title": "Protecting Americans from Foreign Extremism"
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/": {
+      "categories": [
+        "Presidential Actions",
+        "Executive Orders"
+      ],
+      "last_accessed": "2026-12-23T23:58:07.585652+00:00",
+      "paths": [
+        "Actions/Executive Orders/2026/12/23/PROTECTING_THE_INTEGRITY_OF_THE_SUPPLEMENTAL_NUTRITION_ASSISTANCE_PROGRAM.md"
+      ],
+      "published": "2026-12-23T17:47:08-05:00",
+      "title": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM"
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/": {
       "categories": [
@@ -26465,6 +26522,17 @@
       ],
       "published": "2026-12-11T14:42:26-05:00",
       "title": "President Trump Scores Major Wins for the American People in a Week of Bold Action"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-23T23:58:08.368024+00:00",
+      "paths": [
+        "Releases/2026/12/23/President_Trump_Signs_Farm_Bill_Into_Law_Delivering_Historic_Victory_for_American_Farmers_Ranchers_and_Agriculture.md"
+      ],
+      "published": "2026-12-23T17:11:25-05:00",
+      "title": "President Trump Signs Farm Bill Into Law, Delivering Historic Victory for American Farmers, Ranchers, and Agriculture"
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
       "categories": [
