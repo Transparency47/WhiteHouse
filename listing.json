@@ -1,6 +1,58 @@
 {
-  "generatedAt": "2026-12-24T13:21:47.576112+00:00",
+  "generatedAt": "2026-12-24T19:48:15.085889+00:00",
   "records": [
+    {
+      "category": "Releases",
+      "date": "2026-12-24",
+      "id": "whitehouse:c0341a158a6270b4",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-24T19:48:11.445264+00:00"
+      },
+      "path": "Releases/2026/12/24/WHAT_THEY_ARE_SAYING_President_Trump_Signs_Historic_Farm_Bill_into_Law.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/",
+      "summary": "**President Donald J. Trump** [**signed into law**](https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/) **the Farm, Food, and National Security Act of 2026 \u2014 the first com",
+      "title": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law"
+    },
+    {
+      "category": "Presidential Memoranda",
+      "date": "2026-12-24",
+      "id": "whitehouse:1228e04b4b58dc95",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-24T19:48:10.627433+00:00"
+      },
+      "path": "Actions/Memoranda/2026/12/24/Protecting_American_Workers_from_the_Corporate_Offshoring_of_White_Collar_Jobs.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+      "summary": "MEMORANDUM FOR THE SECRETARY OF COMMERCE",
+      "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs"
+    },
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-24",
+      "id": "whitehouse:3b96918476281cf3",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-24T19:48:10.236229+00:00"
+      },
+      "path": "Briefings/2026/12/24/Presidential_Message_on_Christmas.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/",
+      "summary": "Over 2,000 years ago, our Lord and Savior, Jesus Christ, was born in a humble manger in the city of Bethlehem. Two millennia later, this holy and joyous miracle remains the most precious and wonderous gift to mankind. This Christmas, we join our brothers and sisters in Christ to ",
+      "title": "Presidential Message on Christmas"
+    },
+    {
+      "category": "Fact Sheets",
+      "date": "2026-12-24",
+      "id": "whitehouse:885f621682b1fca4",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-24T19:48:11.018131+00:00"
+      },
+      "path": "Fact Sheets/2026/12/24/Fact_Sheet_President_Donald_J_Trump_Protects_American_Workers_from_the_Corporate_Offshoring_of_White_Collar_Jobs.md",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+      "summary": "**SAFEGUARDING AMERICAN JOBS:** Today, President Donald J. Trump signed a Presidential Memorandum directing his Administration to identify Presidential authorities available to defend American white-collar jobs from offshoring.",
+      "title": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs"
+    },
     {
       "category": "Releases",
       "date": "2026-12-23",

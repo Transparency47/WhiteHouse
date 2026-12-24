@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-24T13:21:43.356270+00:00",
+  "last_successful_run": "2026-12-24T19:48:12.612038+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -6029,6 +6029,17 @@
       "published": "2026-12-15T15:13:33-05:00",
       "title": "Presidential Message on Bill of Rights Day"
     },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-24T19:48:10.236229+00:00",
+      "paths": [
+        "Briefings/2026/12/24/Presidential_Message_on_Christmas.md"
+      ],
+      "published": "2026-12-24T14:34:39-05:00",
+      "title": "Presidential Message on Christmas"
+    },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/": {
       "categories": [
         "Briefings & Statements"
@@ -10329,6 +10340,17 @@
       ],
       "published": "2026-12-04T20:24:08-05:00",
       "title": "Fact Sheet: President Donald J. Trump Preserves American Icon John Wayne\u2019s Legacy Against Radicals Who Seek to Tear Down American Culture"
+    },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/": {
+      "categories": [
+        "Fact Sheets"
+      ],
+      "last_accessed": "2026-12-24T19:48:11.018131+00:00",
+      "paths": [
+        "Fact Sheets/2026/12/24/Fact_Sheet_President_Donald_J_Trump_Protects_American_Workers_from_the_Corporate_Offshoring_of_White_Collar_Jobs.md"
+      ],
+      "published": "2026-12-24T12:30:00-05:00",
+      "title": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs"
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/": {
       "categories": [
@@ -18409,6 +18431,18 @@
       ],
       "published": "2026-12-11T16:37:30-05:00",
       "title": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry"
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/": {
+      "categories": [
+        "Presidential Actions",
+        "Presidential Memoranda"
+      ],
+      "last_accessed": "2026-12-24T19:48:10.627433+00:00",
+      "paths": [
+        "Actions/Memoranda/2026/12/24/Protecting_American_Workers_from_the_Corporate_Offshoring_of_White_Collar_Jobs.md"
+      ],
+      "published": "2026-12-24T12:30:00-05:00",
+      "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs"
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/": {
       "categories": [
@@ -26654,6 +26688,17 @@
       ],
       "published": "2026-12-04T14:49:38-05:00",
       "title": "Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America\u2019s Highways"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-24T19:48:11.445264+00:00",
+      "paths": [
+        "Releases/2026/12/24/WHAT_THEY_ARE_SAYING_President_Trump_Signs_Historic_Farm_Bill_into_Law.md"
+      ],
+      "published": "2026-12-24T12:18:47-05:00",
+      "title": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law"
     },
     "https://www.whitehouse.gov/releases/2026/12/winning-on-every-front-president-trump-secures-the-border-drains-the-swamp-and-delivers-relief-at-the-pump/": {
       "categories": [
