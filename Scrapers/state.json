@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-25T05:04:39.443491+00:00",
+  "last_successful_run": "2026-12-25T13:10:10.726873+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -6072,6 +6072,17 @@
       ],
       "published": "2026-12-02T19:13:52-05:00",
       "title": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-25T13:10:09.565572+00:00",
+      "paths": [
+        "Briefings/2026/12/25/Presidential_Message_on_the_250th_Anniversary_of_General_George_Washingtons_Crossing_of_the_Delaware.md"
+      ],
+      "published": "2026-12-25T08:00:00-05:00",
+      "title": "Presidential Message on the 250th Anniversary of General George Washington\u2019s Crossing of the Delaware"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/": {
       "categories": [

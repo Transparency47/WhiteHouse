@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-25T05:04:43.610157+00:00",
+  "generatedAt": "2026-12-25T13:10:14.199434+00:00",
   "records": [
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-25",
+      "id": "whitehouse:10908d4130688e8e",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-25T13:10:09.565572+00:00"
+      },
+      "path": "Briefings/2026/12/25/Presidential_Message_on_the_250th_Anniversary_of_General_George_Washingtons_Crossing_of_the_Delaware.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/",
+      "summary": "On this day 250 years ago, the cause of American Independence was gloriously rescued by General George Washington and 2,400 Patriots who braved the ice-choked Delaware River in the dead of night, shocked the world with Victory at Trenton, thereby saving the Revolution and setting",
+      "title": "Presidential Message on the 250th Anniversary of General George Washington\u2019s Crossing of the Delaware"
+    },
     {
       "category": "Releases",
       "date": "2026-12-24",
