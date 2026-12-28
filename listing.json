@@ -1,6 +1,58 @@
 {
-  "generatedAt": "2026-12-28T07:47:01.336197+00:00",
+  "generatedAt": "2026-12-28T18:39:19.984204+00:00",
   "records": [
+    {
+      "category": "Releases",
+      "date": "2026-12-28",
+      "id": "whitehouse:e94aa59f31d3548d",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-28T18:39:13.748124+00:00"
+      },
+      "path": "Releases/2026/12/28/President_Trump_Delivers_for_Our_Nations_Heroes_By_Signing_The_Historic_Take_Care_of_Americas_Veterans_Act.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/",
+      "summary": "Today, President Donald J. Trump signed the [**Major Richard Star Take Care of America\u2019s Veterans Act**,](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-major-richard-star-take-care-of-americas-veterans-act-into-law/) delivering the m",
+      "title": "President Trump Delivers for Our Nation\u2019s Heroes By Signing The Historic Take Care of America\u2019s Veteran\u2019s Act"
+    },
+    {
+      "category": "Fact Sheets",
+      "date": "2026-12-28",
+      "id": "whitehouse:3bc4e2d52c9c7ffe",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-28T18:39:14.919038+00:00"
+      },
+      "path": "Fact Sheets/2026/12/28/Fact_Sheet_President_Donald_J_Trump_Signs_the_Major_Richard_Star_Take_Care_of_Americas_Veterans_Act_into_Law.md",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-major-richard-star-take-care-of-americas-veterans-act-into-law/",
+      "summary": "**EXPANDING HEALTHCARE ACCESS AND CREATING OPPORTUNITY FOR AMERICA\u2019S HEROES:** Today, President Donald J. Trump signed the Major Richard Star Take Care of America\u2019s Veterans Act to accelerate and expand veterans\u2019 access to healthcare and job opportunities \u2013 the most important bil",
+      "title": "Fact Sheet: President Donald J. Trump Signs the Major Richard Star Take Care of America\u2019s Veterans Act into Law"
+    },
+    {
+      "category": "Fact Sheets",
+      "date": "2026-12-28",
+      "id": "whitehouse:3d700f478706c929",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-28T18:39:14.525779+00:00"
+      },
+      "path": "Fact Sheets/2026/12/28/Fact_Sheet_President_Donald_J_Trump_Signs_Kayleighs_Law.md",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-kayleighs-law/",
+      "summary": "**SAFEGUARDING VICTIMS FROM THEIR ABUSERS:** Today, President Donald J. Trump signed Kayleigh\u2019s Law Act of 2026 (the Act) into law to protect victims of serious offenses involving violence or sexual abuse from their abusers.",
+      "title": "Fact Sheet: President Donald J. Trump Signs Kayleigh\u2019s Law"
+    },
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-28",
+      "id": "whitehouse:43c8372d186d8570",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-28T18:39:14.135514+00:00"
+      },
+      "path": "Briefings/2026/12/28/Congressional_Bills_H_R_8481_and_H_R_9237_Signed_into_Law.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law/",
+      "summary": "On Monday, December 28, 2026, the President signed into law:",
+      "title": "Congressional Bills H.R. 8481 and H.R. 9237 Signed into Law"
+    },
     {
       "category": "Briefings & Statements",
       "date": "2026-12-25",
