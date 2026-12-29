@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-29T10:29:53.669308+00:00",
+  "last_successful_run": "2026-12-29T18:32:48.504286+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -26765,6 +26765,17 @@
       ],
       "published": "2026-12-04T14:49:38-05:00",
       "title": "Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America\u2019s Highways"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-29T18:32:47.334215+00:00",
+      "paths": [
+        "Releases/2026/12/29/What_They_Are_Saying_President_Trump_Orders_Precision_Strikes_Neutralizing_Direct_Threat_to_the_American_Homeland.md"
+      ],
+      "published": "2026-12-29T11:33:44-05:00",
+      "title": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland"
     },
     "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/": {
       "categories": [

@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-29T10:29:57.888742+00:00",
+  "generatedAt": "2026-12-29T18:32:50.983957+00:00",
   "records": [
+    {
+      "category": "Releases",
+      "date": "2026-12-29",
+      "id": "whitehouse:2754d2f189b284b3",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-29T18:32:47.334215+00:00"
+      },
+      "path": "Releases/2026/12/29/What_They_Are_Saying_President_Trump_Orders_Precision_Strikes_Neutralizing_Direct_Threat_to_the_American_Homeland.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/",
+      "summary": "**On December 28, at President Donald J. Trump\u2019s direction, the U.S. military and U.S. Southern Command carried out** [**precision strikes**](https://x.com/WhiteHouse/status/2137449081597247667) **that destroyed the communist Cuban regime\u2019s offensive drone and missile program \u2014 a",
+      "title": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland"
+    },
     {
       "category": "Briefings & Statements",
       "date": "2026-12-28",
