@@ -9,3 +9,12 @@
 - Date accessed: 2026-12-28T18:39:14.135514+00:00
 - Markdown filename: Congressional_Bills_H_R_8481_and_H_R_9237_Signed_into_Law.md
 
+## Presidential Message on National Pledge of Allegiance Day
+
+- URL: https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c/
+- Title: Presidential Message on National Pledge of Allegiance Day
+- Category: Briefings & Statements
+- Date published: 2026-12-28T18:34:59-05:00
+- Date accessed: 2026-12-29T02:12:11.058735+00:00
+- Markdown filename: Presidential_Message_on_National_Pledge_of_Allegiance_Day.md
+

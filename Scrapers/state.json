@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-28T18:39:16.112937+00:00",
+  "last_successful_run": "2026-12-29T02:12:12.683730+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -6073,6 +6073,17 @@
       "published": "2026-12-03T17:45:13-05:00",
       "title": "Presidential Message on National Impaired Driving Prevention Month"
     },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-29T02:12:11.058735+00:00",
+      "paths": [
+        "Briefings/2026/12/28/Presidential_Message_on_National_Pledge_of_Allegiance_Day.md"
+      ],
+      "published": "2026-12-28T18:34:59-05:00",
+      "title": "Presidential Message on National Pledge of Allegiance Day"
+    },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/": {
       "categories": [
         "Briefings & Statements"
@@ -10450,6 +10461,17 @@
       ],
       "published": "2026-12-03T15:17:30-05:00",
       "title": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law"
+    },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/": {
+      "categories": [
+        "Fact Sheets"
+      ],
+      "last_accessed": "2026-12-29T02:12:11.472113+00:00",
+      "paths": [
+        "Fact Sheets/2026/12/28/Fact_Sheet_President_Trump_Takes_Decisive_Action_to_Eliminate_Cubas_Drone_and_Missile_Threat_to_the_American_Homeland.md"
+      ],
+      "published": "2026-12-28T13:54:33-05:00",
+      "title": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba\u2019s Drone and Missile Threat to the American Homeland"
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/": {
       "categories": [

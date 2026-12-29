@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-28T18:39:19.984204+00:00",
+  "generatedAt": "2026-12-29T02:12:16.910293+00:00",
   "records": [
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-28",
+      "id": "whitehouse:e7974d43a43278a8",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-29T02:12:11.058735+00:00"
+      },
+      "path": "Briefings/2026/12/28/Presidential_Message_on_National_Pledge_of_Allegiance_Day.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c/",
+      "summary": "For over 250 years, the founding values and unshakable spirit embodied in our Pledge of Allegiance have sustained our people, strengthened our Republic, and made America the most powerful force for good in the history of the world. This National Pledge of Allegiance Day, we recog",
+      "title": "Presidential Message on National Pledge of Allegiance Day"
+    },
     {
       "category": "Releases",
       "date": "2026-12-28",
@@ -13,6 +26,19 @@
       "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/",
       "summary": "Today, President Donald J. Trump signed the [**Major Richard Star Take Care of America\u2019s Veterans Act**,](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-major-richard-star-take-care-of-americas-veterans-act-into-law/) delivering the m",
       "title": "President Trump Delivers for Our Nation\u2019s Heroes By Signing The Historic Take Care of America\u2019s Veteran\u2019s Act"
+    },
+    {
+      "category": "Fact Sheets",
+      "date": "2026-12-28",
+      "id": "whitehouse:683cc45bde59ee2f",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-29T02:12:11.472113+00:00"
+      },
+      "path": "Fact Sheets/2026/12/28/Fact_Sheet_President_Trump_Takes_Decisive_Action_to_Eliminate_Cubas_Drone_and_Missile_Threat_to_the_American_Homeland.md",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+      "summary": "**ELIMINATING A DIRECT THREAT TO THE AMERICAN HOMELAND:** President Trump will never allow a hostile communist regime to develop and deploy lethal weapons capable of threatening Americans from within our own hemisphere. At his direction, the United States Military and U.S. Southe",
+      "title": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba\u2019s Drone and Missile Threat to the American Homeland"
     },
     {
       "category": "Fact Sheets",
