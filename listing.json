@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:39:37.327233+00:00",
+  "generatedAt": "2026-12-30T15:49:04.139042+00:00",
   "records": [
     {
       "category": "Briefings & Statements",
@@ -26,6 +26,19 @@
       "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/",
       "summary": "**On December 28, at President Donald J. Trump\u2019s direction, the U.S. military and U.S. Southern Command carried out** [**precision strikes**](https://x.com/WhiteHouse/status/2137449081597247667) **that destroyed the communist Cuban regime\u2019s offensive drone and missile program \u2014 a",
       "title": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland"
+    },
+    {
+      "category": "Releases",
+      "date": "2026-12-29",
+      "id": "whitehouse:bcd2be4e0d4d8d2b",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-30T15:48:59.588325+00:00"
+      },
+      "path": "Releases/2026/12/29/Latin_American_Leaders_Rally_Behind_President_Trumps_Decisive_Strike_on_Cuba.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/",
+      "summary": "Tonight, President Donald J. Trump convened the leaders of the Shield of the Americas, where partners across the hemisphere voiced strong support for his decisive precision strikes that destroyed the Communist Cuban regime\u2019s offensive drone and missile program just 90 miles from ",
+      "title": "Latin American Leaders Rally Behind President Trump\u2019s Decisive Strike on Cuba"
     },
     {
       "category": "Briefings & Statements",

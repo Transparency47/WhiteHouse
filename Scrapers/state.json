@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-30T07:39:34.311124+00:00",
+  "last_successful_run": "2026-12-30T15:49:00.760449+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -26545,6 +26545,17 @@
       ],
       "published": "2026-12-08T17:40:12-05:00",
       "title": "ICYMI: VP\u2019s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2026-12-30T15:48:59.588325+00:00",
+      "paths": [
+        "Releases/2026/12/29/Latin_American_Leaders_Rally_Behind_President_Trumps_Decisive_Strike_on_Cuba.md"
+      ],
+      "published": "2026-12-29T23:30:00-05:00",
+      "title": "Latin American Leaders Rally Behind President Trump\u2019s Decisive Strike on Cuba"
     },
     "https://www.whitehouse.gov/releases/2026/12/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-the-argentine-republic-regarding-the-technology-prosperity-deal/": {
       "categories": [
