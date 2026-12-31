@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-31T10:16:39.457971+00:00",
+  "generatedAt": "2026-12-31T18:26:30.507703+00:00",
   "records": [
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-31",
+      "id": "whitehouse:3c8bf3deabe44813",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-31T18:26:25.088968+00:00"
+      },
+      "path": "Briefings/2026/12/31/President_Trump_Signed_7_Congressional_Bills_Into_Law.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+      "summary": "On Wednesday, December 30, 2026, the President signed into law:",
+      "title": "President Trump Signed 7 Congressional Bills Into Law"
+    },
     {
       "category": "Proclamations",
       "date": "2026-12-30",

@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-31T10:16:36.432956+00:00",
+  "last_successful_run": "2026-12-31T18:26:26.296180+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -6050,6 +6050,17 @@
       ],
       "published": "2026-12-30T17:56:31-05:00",
       "title": "President Trump Signed 65 Congressional Bills Into Law"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
+      "categories": [
+        "Briefings & Statements"
+      ],
+      "last_accessed": "2026-12-31T18:26:25.088968+00:00",
+      "paths": [
+        "Briefings/2026/12/31/President_Trump_Signed_7_Congressional_Bills_Into_Law.md"
+      ],
+      "published": "2026-12-31T10:00:50-05:00",
+      "title": "President Trump Signed 7 Congressional Bills Into Law"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/": {
       "categories": [
