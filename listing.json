@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-30T21:50:37.223411+00:00",
+  "generatedAt": "2026-12-31T02:12:32.045896+00:00",
   "records": [
+    {
+      "category": "Briefings & Statements",
+      "date": "2026-12-30",
+      "id": "whitehouse:4db8a7c468a28ca1",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-31T02:12:27.752766+00:00"
+      },
+      "path": "Briefings/2026/12/30/President_Trump_Signed_65_Congressional_Bills_Into_Law.md",
+      "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+      "summary": "The President signed into law:",
+      "title": "President Trump Signed 65 Congressional Bills Into Law"
+    },
     {
       "category": "Briefings & Statements",
       "date": "2026-12-30",
