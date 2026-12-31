@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-31T02:12:32.045896+00:00",
+  "generatedAt": "2026-12-31T10:16:39.457971+00:00",
   "records": [
+    {
+      "category": "Proclamations",
+      "date": "2026-12-30",
+      "id": "whitehouse:94158848404c6d68",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-31T10:16:33.630667+00:00"
+      },
+      "path": "Actions/Proclamations/2026/12/30/To_Take_Certain_Actions_Under_the_African_Growth_and_Opportunity_Act_and_for_Other_Purposes.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
+      "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA",
+      "title": "To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes"
+    },
     {
       "category": "Briefings & Statements",
       "date": "2026-12-30",
@@ -39,6 +52,58 @@
       "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
       "summary": "We, the Heads of State and Government of the countries participating in the Shield of the Americas, recognize the security concerns expressed by the United States regarding the reported development of drone and missile capabilities in Cuba. We reaffirm our shared commitment to ad",
       "title": "Joint Declaration by the Shield of the Americas on Cuba"
+    },
+    {
+      "category": "Proclamations",
+      "date": "2026-12-30",
+      "id": "whitehouse:672a1f388bc9aab8",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-31T10:16:34.435644+00:00"
+      },
+      "path": "Actions/Proclamations/2026/12/30/Further_Strengthening_Actions_Taken_to_Adjust_Imports_of_Copper_into_the_United_States.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+      "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA",
+      "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States"
+    },
+    {
+      "category": "Fact Sheets",
+      "date": "2026-12-30",
+      "id": "whitehouse:06db2d9c7bf7fb59",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-31T10:16:35.250652+00:00"
+      },
+      "path": "Fact Sheets/2026/12/30/Fact_Sheet_President_Donald_J_Trump_Protects_U_S_National_Security_by_Ending_Money_Transfers_to_Somalia.md",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/",
+      "summary": "**BANNING REMITTANCES TO SOMALIA:** Today, President Donald J. Trump signed an Executive Order prohibiting money transfers to the country of Somalia from or through the United States, or from a U.S. person, wherever located, to protect U.S. national security and stop the leakage ",
+      "title": "Fact Sheet: President Donald J. Trump Protects U.S. National Security by Ending Money Transfers to Somalia"
+    },
+    {
+      "category": "Fact Sheets",
+      "date": "2026-12-30",
+      "id": "whitehouse:3ed516ee5cf44319",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-31T10:16:34.033023+00:00"
+      },
+      "path": "Fact Sheets/2026/12/30/Fact_Sheet_President_Donald_J_Trump_Addresses_National_Security_Risks_by_Protecting_the_American_Copper_Refining_Industry.md",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+      "summary": "**STRENGTHENING AMERICA\u2019S COPPER REFINING INDUSTRY:** Today, President Donald J. Trump signed a Proclamation pursuant to Section 232 of the Trade Expansion Act of 1962 to address the national security threat posed by refined copper imports into the United States and to boost the ",
+      "title": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry"
+    },
+    {
+      "category": "Executive Orders",
+      "date": "2026-12-30",
+      "id": "whitehouse:f96649e26a50e9c7",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2026-12-31T10:16:34.838643+00:00"
+      },
+      "path": "Actions/Executive Orders/2026/12/30/Addressing_Threats_to_the_United_States_Posed_by_the_Situation_in_Somalia.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+      "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including the International Emergency Economic Powers Act (50 U.S.C. 1701 *et seq.*) (IEEPA), the National Emergencies Act (50 U.S.C. 1601 *et seq.*), and section 301 of t",
+      "title": "Addressing Threats to the United States Posed by the Situation in Somalia"
     },
     {
       "category": "Briefings & Statements",
