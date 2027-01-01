@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-31T18:26:30.507703+00:00",
+  "generatedAt": "2027-01-01T00:01:37.141453+00:00",
   "records": [
+    {
+      "category": "Proclamations",
+      "date": "2026-12-31",
+      "id": "whitehouse:4bb0f94a34611904",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2027-01-01T00:01:26.886874+00:00"
+      },
+      "path": "Actions/Proclamations/2026/12/31/Strengthening_Actions_Taken_to_Adjust_Imports_of_Automobiles_and_Their_Parts_into_the_United_States.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+      "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA",
+      "title": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States"
+    },
     {
       "category": "Briefings & Statements",
       "date": "2026-12-31",
@@ -13,6 +26,71 @@
       "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
       "summary": "On Wednesday, December 30, 2026, the President signed into law:",
       "title": "President Trump Signed 7 Congressional Bills Into Law"
+    },
+    {
+      "category": "Presidential Memoranda",
+      "date": "2026-12-31",
+      "id": "whitehouse:570fc9340fb5b01b",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2027-01-01T00:01:26.009961+00:00"
+      },
+      "path": "Actions/Memoranda/2026/12/31/Investigation_and_Enforcement_of_the_Communist_Control_Act_Against_Persons_and_Organizations_Involved_with_the_Communist_Cuban_Regime.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/",
+      "summary": "MEMORANDUM FOR THE ATTORNEY GENERAL",
+      "title": "Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime"
+    },
+    {
+      "category": "Proclamations",
+      "date": "2026-12-31",
+      "id": "whitehouse:2389e842c5236471",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2027-01-01T00:01:27.680431+00:00"
+      },
+      "path": "Actions/Proclamations/2026/12/31/Further_Strengthening_American_Automotive_Manufacturing_and_Adjusting_Imports_of_Automobiles_and_Automobile_Parts_into_the_United_States.md",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
+      "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA",
+      "title": "Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles and Automobile Parts into the United States"
+    },
+    {
+      "category": "Fact Sheets",
+      "date": "2026-12-31",
+      "id": "whitehouse:af63fbf6a636e816",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2027-01-01T00:01:27.276252+00:00"
+      },
+      "path": "Fact Sheets/2026/12/31/Fact_Sheet_President_Donald_J_Trump_Takes_Further_Trade_Action_to_Accelerate_Investment_in_American_Automotive_Manufacturing.md",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/",
+      "summary": "**FORTIFYING AMERICA\u2019S AUTOMOTIVE INDUSTRIAL BASE:** Today, President Donald J. Trump signed a trade proclamation to safeguard our national security by accelerating new large-scale investment in American automotive manufacturing and strengthening domestic production capacity of a",
+      "title": "Fact Sheet: President Donald J. Trump Takes Further Trade Action to Accelerate Investment in American Automotive Manufacturing"
+    },
+    {
+      "category": "Fact Sheets",
+      "date": "2026-12-31",
+      "id": "whitehouse:b4162091af73f45a",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2027-01-01T00:01:26.399854+00:00"
+      },
+      "path": "Fact Sheets/2026/12/31/Fact_Sheet_President_Donald_J_Trump_Takes_Action_to_Bolster_the_American_Automobile_Sector_By_Increasing_Tariffs_on_Canadian_Passenger_Vehicles_and_Core_Automobile_Parts.md",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+      "summary": "**ADVANCING AMERICA\u2019S ECONOMIC AND NATIONAL SECURITY:** Today, President Donald J. Trump signed a proclamation that will increase tariffs on Canadian passenger vehicles and core automobile parts imported from Canada in response to actions taken by Canada that undermine the nation",
+      "title": "Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts"
+    },
+    {
+      "category": "Releases",
+      "date": "2026-12-31",
+      "id": "whitehouse:860dc2a2d4c4f1e7",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2027-01-01T00:01:28.072638+00:00"
+      },
+      "path": "Releases/2026/12/31/Democrats_Defend_Communist_Cuba_a_State_Sponsor_of_Terrorism_90_Miles_from_Our_Shores.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/",
+      "summary": "**Democrats are siding with a communist regime and** [**state sponsor of terrorism**](https://www.state.gov/state-sponsors-of-terrorism) **that jails dissidents, harbors terrorists, and gives our adversaries a foothold 90 miles from the American homeland.** After President Donald",
+      "title": "Democrats Defend Communist Cuba \u2014 a State Sponsor of Terrorism 90 Miles from Our Shores"
     },
     {
       "category": "Proclamations",

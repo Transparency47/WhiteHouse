@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-31T18:26:26.296180+00:00",
+  "last_successful_run": "2027-01-01T00:01:29.641248+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -10517,6 +10517,28 @@
       "published": "2026-12-11T17:34:00-05:00",
       "title": "Fact Sheet: President Donald J. Trump Strengthens American Cybersecurity in the Era of Super Intelligence"
     },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/": {
+      "categories": [
+        "Fact Sheets"
+      ],
+      "last_accessed": "2027-01-01T00:01:26.399854+00:00",
+      "paths": [
+        "Fact Sheets/2026/12/31/Fact_Sheet_President_Donald_J_Trump_Takes_Action_to_Bolster_the_American_Automobile_Sector_By_Increasing_Tariffs_on_Canadian_Passenger_Vehicles_and_Core_Automobile_Parts.md"
+      ],
+      "published": "2026-12-31T16:36:33-05:00",
+      "title": "Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts"
+    },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/": {
+      "categories": [
+        "Fact Sheets"
+      ],
+      "last_accessed": "2027-01-01T00:01:27.276252+00:00",
+      "paths": [
+        "Fact Sheets/2026/12/31/Fact_Sheet_President_Donald_J_Trump_Takes_Further_Trade_Action_to_Accelerate_Investment_in_American_Automotive_Manufacturing.md"
+      ],
+      "published": "2026-12-31T16:25:49-05:00",
+      "title": "Fact Sheet: President Donald J. Trump Takes Further Trade Action to Accelerate Investment in American Automotive Manufacturing"
+    },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/": {
       "categories": [
         "Fact Sheets"
@@ -18540,6 +18562,30 @@
       "published": "2026-12-30T21:39:01-05:00",
       "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States"
     },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/": {
+      "categories": [
+        "Presidential Actions",
+        "Proclamations"
+      ],
+      "last_accessed": "2027-01-01T00:01:27.680431+00:00",
+      "paths": [
+        "Actions/Proclamations/2026/12/31/Further_Strengthening_American_Automotive_Manufacturing_and_Adjusting_Imports_of_Automobiles_and_Automobile_Parts_into_the_United_States.md"
+      ],
+      "published": "2026-12-31T16:22:31-05:00",
+      "title": "Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles and Automobile Parts into the United States"
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/": {
+      "categories": [
+        "Presidential Actions",
+        "Presidential Memoranda"
+      ],
+      "last_accessed": "2027-01-01T00:01:26.009961+00:00",
+      "paths": [
+        "Actions/Memoranda/2026/12/31/Investigation_and_Enforcement_of_the_Communist_Control_Act_Against_Persons_and_Organizations_Involved_with_the_Communist_Cuban_Regime.md"
+      ],
+      "published": "2026-12-31T17:00:24-05:00",
+      "title": "Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime"
+    },
     "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": {
       "categories": [
         "Presidential Actions",
@@ -18671,6 +18717,18 @@
       ],
       "published": "2026-12-04T20:40:31-05:00",
       "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE"
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/": {
+      "categories": [
+        "Presidential Actions",
+        "Proclamations"
+      ],
+      "last_accessed": "2027-01-01T00:01:26.886874+00:00",
+      "paths": [
+        "Actions/Proclamations/2026/12/31/Strengthening_Actions_Taken_to_Adjust_Imports_of_Automobiles_and_Their_Parts_into_the_United_States.md"
+      ],
+      "published": "2026-12-31T16:30:00-05:00",
+      "title": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States"
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/": {
       "categories": [
@@ -26626,6 +26684,17 @@
       ],
       "published": "2026-12-15T18:17:19-05:00",
       "title": "Defend Our Nation, Protect our Troops, and Secure Our Homeland: The Time to Reauthorize FISA Section 702 Is Now"
+    },
+    "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2027-01-01T00:01:28.072638+00:00",
+      "paths": [
+        "Releases/2026/12/31/Democrats_Defend_Communist_Cuba_a_State_Sponsor_of_Terrorism_90_Miles_from_Our_Shores.md"
+      ],
+      "published": "2026-12-31T15:00:31-05:00",
+      "title": "Democrats Defend Communist Cuba \u2014 a State Sponsor of Terrorism 90 Miles from Our Shores"
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
       "categories": [
