@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2027-01-01T16:24:28.001847+00:00",
+  "generatedAt": "2027-01-01T22:33:13.869768+00:00",
   "records": [
+    {
+      "category": "Releases",
+      "date": "2027-01-01",
+      "id": "whitehouse:359fe3fb24414bdd",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2027-01-01T22:33:09.334847+00:00"
+      },
+      "path": "Releases/2027/01/01/ICYMI_New_Poll_Shows_Overwhelming_Support_for_President_Trumps_Strike_to_Stop_Communist_Cubas_Weapons_Threat.md",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/",
+      "summary": "A [new national poll](https://www.newsmax.com/world/globaltalk/poll-cuba-u-s-military/2026/12/31/id/1281262/) finds broad bipartisan support for President Donald J. Trump\u2019s efforts to stop the communist Cuban regime from developing offensive weapons that threaten the American hom",
+      "title": "ICYMI: New Poll Shows Overwhelming Support for President Trump\u2019s Strike to Stop Communist Cuba\u2019s Weapons Threat"
+    },
     {
       "category": "Proclamations",
       "date": "2026-12-31",

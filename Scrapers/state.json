@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2027-01-01T16:24:24.950343+00:00",
+  "last_successful_run": "2027-01-01T22:33:10.516303+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -26992,6 +26992,17 @@
       ],
       "published": "2026-12-14T16:02:24-05:00",
       "title": "Winning on Every Front: President Trump Secures the Border, Drains the Swamp, and Delivers Relief at the Pump"
+    },
+    "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/": {
+      "categories": [
+        "Releases"
+      ],
+      "last_accessed": "2027-01-01T22:33:09.334847+00:00",
+      "paths": [
+        "Releases/2027/01/01/ICYMI_New_Poll_Shows_Overwhelming_Support_for_President_Trumps_Strike_to_Stop_Communist_Cubas_Weapons_Threat.md"
+      ],
+      "published": "2027-01-01T12:47:47-05:00",
+      "title": "ICYMI: New Poll Shows Overwhelming Support for President Trump\u2019s Strike to Stop Communist Cuba\u2019s Weapons Threat"
     },
     "https://www.whitehouse.gov/remarks/2025/01/the-inaugural-address/": {
       "categories": [
