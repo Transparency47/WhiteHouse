@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2027-01-02T11:07:11.804236+00:00",
+  "last_successful_run": "2027-01-02T17:56:44.065176+00:00",
   "seen_urls": {
     "https://www.whitehouse.gov/briefings-statements/2025/01/first-lady-melania-trumps-official-portrait/": {
       "categories": [
@@ -10593,6 +10593,17 @@
       ],
       "published": "2026-12-16T15:30:00-05:00",
       "title": "President Trump\u2019s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami"
+    },
+    "https://www.whitehouse.gov/fact-sheets/2027/01/fact-sheet-president-trump-authorizes-decisive-military-action-in-response-to-iranian-threats/": {
+      "categories": [
+        "Fact Sheets"
+      ],
+      "last_accessed": "2027-01-02T17:56:42.902200+00:00",
+      "paths": [
+        "Fact Sheets/2027/01/02/Fact_Sheet_President_Trump_Authorizes_Decisive_Military_Action_in_Response_to_Iranian_Threats.md"
+      ],
+      "published": "2027-01-02T10:51:58-05:00",
+      "title": "Fact Sheet: President Trump Authorizes Decisive Military Action in Response to Iranian Threats"
     },
     "https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism/": {
       "categories": [

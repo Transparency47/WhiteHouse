@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2027-01-02T11:07:14.536097+00:00",
+  "generatedAt": "2027-01-02T17:56:46.601681+00:00",
   "records": [
+    {
+      "category": "Fact Sheets",
+      "date": "2027-01-02",
+      "id": "whitehouse:928f8a55c1291f16",
+      "kind": "whitehouse_record",
+      "metadata": {
+        "dateAccessed": "2027-01-02T17:56:42.902200+00:00"
+      },
+      "path": "Fact Sheets/2027/01/02/Fact_Sheet_President_Trump_Authorizes_Decisive_Military_Action_in_Response_to_Iranian_Threats.md",
+      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2027/01/fact-sheet-president-trump-authorizes-decisive-military-action-in-response-to-iranian-threats/",
+      "summary": "**PRESIDENT TRUMP TAKES DECISIVE MILITARY ACTION AGAINST THE RADICAL ISLAMIC IRANIAN REGIME,** [**DECLASSIFYING INTELLIGENCE**](https://www.whitehouse.gov/iran-evidence/) **REVEALING EXTENSIVE IRANIAN ASSASSINATION CAMPAIGN TARGETING AMERICANS AND PLANS TO DEPLOY CHEMICAL AND BIO",
+      "title": "Fact Sheet: President Trump Authorizes Decisive Military Action in Response to Iranian Threats"
+    },
     {
       "category": "Releases",
       "date": "2027-01-01",
